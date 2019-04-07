@@ -15,7 +15,7 @@ Welcome to the Elastic Map wiki!
 <a href="https://github.com/Mirkes/ElMap/wiki/Elastic Map#L6"><b>EM (Elastic map)</a><br>
 <a href="https://github.com/Mirkes/ElMap/wiki/Elastic Map#L61"><b>&nbsp;&nbsp;&nbsp;&nbsp;Elastic energy</a><br>
 <a href="https://github.com/Mirkes/ElMap/wiki/Elastic Map#L62"><b>&nbsp;&nbsp;&nbsp;&nbsp;Weighted version</a><br>
-<a href="https://github.com/Mirkes/ElMap/wiki/Elastic Map#L63"><b>&nbsp;&nbsp;&nbsp;&nbsp;λ and μ choice</a><br>
+<a href="https://github.com/Mirkes/ElMap/wiki/Elastic Map#L63"><b>&nbsp;&nbsp;&nbsp;&nbsp;&lambda; and &mu; choice</a><br>
 <a href="https://github.com/Mirkes/ElMap/wiki/Elastic Map#L64"><b>&nbsp;&nbsp;&nbsp;&nbsp;PQSQR for data</a><br>
 <a href="https://github.com/Mirkes/ElMap/wiki/Elastic Map#L65"><b>&nbsp;&nbsp;&nbsp;&nbsp;Weighted PQSQ version</a><br>
 <a href="https://github.com/Mirkes/ElMap/wiki/Elastic Map#L66"><b>&nbsp;&nbsp;&nbsp;&nbsp;geometry</a><br>Function description
@@ -39,7 +39,7 @@ Welcome to the Elastic Map wiki!
 ## <a name="L6">EM (Elastic map)
 ## <a name="L61">Elastic energy
 ## <a name="L62">Weighted version
-## <a name="L63">λ and μ choice
+## <a name="L63">&lambda; and &mu; choice
 ## <a name="L64">PQSQR for data
 ## <a name="L65">Weighted PQSQ version
 ## <a name="L66">Function description
