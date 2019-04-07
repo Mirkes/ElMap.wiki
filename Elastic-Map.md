@@ -18,9 +18,26 @@ Welcome to the Elastic Map wiki!
 <a href="https://github.com/Mirkes/ElMap/wiki/Elastic Map#L63"><b>&nbsp;&nbsp;&nbsp;&nbsp;&lambda; and &mu; choice</a><br>
 <a href="https://github.com/Mirkes/ElMap/wiki/Elastic Map#L64"><b>&nbsp;&nbsp;&nbsp;&nbsp;PQSQR for data</a><br>
 <a href="https://github.com/Mirkes/ElMap/wiki/Elastic Map#L65"><b>&nbsp;&nbsp;&nbsp;&nbsp;Weighted PQSQ version</a><br>
-<a href="https://github.com/Mirkes/ElMap/wiki/Elastic Map#L66"><b>&nbsp;&nbsp;&nbsp;&nbsp;geometry</a><br>Function description
+<a href="https://github.com/Mirkes/ElMap/wiki/Elastic Map#L66"><b>&nbsp;&nbsp;&nbsp;&nbsp;Function description</a><br>
 <a href="https://github.com/Mirkes/ElMap/wiki/Elastic Map#L7"><b>geometry</a><br>
 <a href="https://github.com/Mirkes/ElMap/wiki/Elastic Map#L71"><b>&nbsp;&nbsp;&nbsp;&nbsp;geometry</a><br>
+<a href="https://github.com/Mirkes/ElMap/wiki/Elastic Map#L72"><b>&nbsp;&nbsp;&nbsp;&nbsp;geometry</a><br>
+<a href="https://github.com/Mirkes/ElMap/wiki/Elastic Map#L73"><b>&nbsp;&nbsp;&nbsp;&nbsp;geometry</a><br>
+<a href="https://github.com/Mirkes/ElMap/wiki/Elastic Map#L74"><b>&nbsp;&nbsp;&nbsp;&nbsp;geometry</a><br>
+<a href="https://github.com/Mirkes/ElMap/wiki/Elastic Map#L75"><b>&nbsp;&nbsp;&nbsp;&nbsp;geometry</a><br>
+<a href="https://github.com/Mirkes/ElMap/wiki/Elastic Map#L76"><b>&nbsp;&nbsp;&nbsp;&nbsp;geometry</a><br>
+<a href="https://github.com/Mirkes/ElMap/wiki/Elastic Map#L77"><b>&nbsp;&nbsp;&nbsp;&nbsp;geometry</a><br>
+<a href="https://github.com/Mirkes/ElMap/wiki/Elastic Map#L8"><b>geometry</a><br>
+<a href="https://github.com/Mirkes/ElMap/wiki/Elastic Map#L81"><b>&nbsp;&nbsp;&nbsp;&nbsp;geometry</a><br>
+<a href="https://github.com/Mirkes/ElMap/wiki/Elastic Map#L82"><b>&nbsp;&nbsp;&nbsp;&nbsp;geometry</a><br>
+<a href="https://github.com/Mirkes/ElMap/wiki/Elastic Map#L83"><b>&nbsp;&nbsp;&nbsp;&nbsp;geometry</a><br>
+<a href="https://github.com/Mirkes/ElMap/wiki/Elastic Map#L84"><b>&nbsp;&nbsp;&nbsp;&nbsp;geometry</a><br>
+<a href="https://github.com/Mirkes/ElMap/wiki/Elastic Map#L9"><b>geometry</a><br>
+<a href="https://github.com/Mirkes/ElMap/wiki/Elastic Map#L10"><b>geometry</a><br>
+<a href="https://github.com/Mirkes/ElMap/wiki/Elastic Map#L101"><b>&nbsp;&nbsp;&nbsp;&nbsp;geometry</a><br>
+<a href="https://github.com/Mirkes/ElMap/wiki/Elastic Map#L102"><b>&nbsp;&nbsp;&nbsp;&nbsp;geometry</a><br>
+<a href="https://github.com/Mirkes/ElMap/wiki/Elastic Map#L103"><b>&nbsp;&nbsp;&nbsp;&nbsp;geometry</a><br>
+<a href="https://github.com/Mirkes/ElMap/wiki/Elastic Map#L11"><b>geometry</a><br>
 
 ## <a name="L1">Introduction
 
@@ -45,3 +62,19 @@ Welcome to the Elastic Map wiki!
 ## <a name="L66">Function description
 ## <a name="L7">
 ## <a name="L71">
+## <a name="L72">
+## <a name="L73">
+## <a name="L74">
+## <a name="L75">
+## <a name="L76">
+## <a name="L77">
+## <a name="L8">
+## <a name="L81">
+## <a name="L82">
+## <a name="L83">
+## <a name="L9">
+## <a name="L10">
+## <a name="L101">
+## <a name="L102">
+## <a name="L103">
+## <a name="L11">
