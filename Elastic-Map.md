@@ -9,18 +9,18 @@ Welcome to the Elastic Map wiki!
 <a href="https://github.com/Mirkes/ElMap/wiki/Elastic Map#L33"><b>&nbsp;&nbsp;&nbsp;&nbsp;Projection of data onto nearest face</a><br>
 <a href="https://github.com/Mirkes/ElMap/wiki/Elastic Map#L4"><b>Fraction of variance unexplained</a><br>
 <a href="https://github.com/Mirkes/ElMap/wiki/Elastic Map#L5"><b>Map extrapolation</a><br>
-<a href="https://github.com/Mirkes/ElMap/wiki/Elastic Map#L51"><b>Extension for OneDMap</a><br>
-<a href="https://github.com/Mirkes/ElMap/wiki/Elastic Map#L52"><b>Extension for rect2DMap</a><br>
-<a href="https://github.com/Mirkes/ElMap/wiki/Elastic Map#L53"><b>Extension for tri2DMap</a><br>
+<a href="https://github.com/Mirkes/ElMap/wiki/Elastic Map#L51"><b>&nbsp;&nbsp;&nbsp;&nbsp;Extension for OneDMap</a><br>
+<a href="https://github.com/Mirkes/ElMap/wiki/Elastic Map#L52"><b>&nbsp;&nbsp;&nbsp;&nbsp;Extension for rect2DMap</a><br>
+<a href="https://github.com/Mirkes/ElMap/wiki/Elastic Map#L53"><b>&nbsp;&nbsp;&nbsp;&nbsp;Extension for tri2DMap</a><br>
 <a href="https://github.com/Mirkes/ElMap/wiki/Elastic Map#L6"><b>EM (Elastic map)</a><br>
-<a href="https://github.com/Mirkes/ElMap/wiki/Elastic Map#L61"><b>Elastic energy</a><br>
-<a href="https://github.com/Mirkes/ElMap/wiki/Elastic Map#L62"><b>Weighted version</a><br>
-<a href="https://github.com/Mirkes/ElMap/wiki/Elastic Map#L63"><b>λ and μ choice</a><br>
-<a href="https://github.com/Mirkes/ElMap/wiki/Elastic Map#L64"><b>PQSQR for data</a><br>
-<a href="https://github.com/Mirkes/ElMap/wiki/Elastic Map#L65"><b>Weighted PQSQ version</a><br>
-<a href="https://github.com/Mirkes/ElMap/wiki/Elastic Map#L66"><b>geometry</a><br>Function description
-<a href="https://github.com/Mirkes/ElMap/wiki/Elastic Map#L66"><b>geometry</a><br>
+<a href="https://github.com/Mirkes/ElMap/wiki/Elastic Map#L61"><b>&nbsp;&nbsp;&nbsp;&nbsp;Elastic energy</a><br>
+<a href="https://github.com/Mirkes/ElMap/wiki/Elastic Map#L62"><b>&nbsp;&nbsp;&nbsp;&nbsp;Weighted version</a><br>
+<a href="https://github.com/Mirkes/ElMap/wiki/Elastic Map#L63"><b>&nbsp;&nbsp;&nbsp;&nbsp;λ and μ choice</a><br>
+<a href="https://github.com/Mirkes/ElMap/wiki/Elastic Map#L64"><b>&nbsp;&nbsp;&nbsp;&nbsp;PQSQR for data</a><br>
+<a href="https://github.com/Mirkes/ElMap/wiki/Elastic Map#L65"><b>&nbsp;&nbsp;&nbsp;&nbsp;Weighted PQSQ version</a><br>
+<a href="https://github.com/Mirkes/ElMap/wiki/Elastic Map#L66"><b>&nbsp;&nbsp;&nbsp;&nbsp;geometry</a><br>Function description
 <a href="https://github.com/Mirkes/ElMap/wiki/Elastic Map#L7"><b>geometry</a><br>
+<a href="https://github.com/Mirkes/ElMap/wiki/Elastic Map#L71"><b>&nbsp;&nbsp;&nbsp;&nbsp;geometry</a><br>
 
 ## <a name="L1">Introduction
 
