@@ -41,7 +41,8 @@ Welcome to the Elastic Map wiki!
 
 ## <a name="L1">Introduction
 
-## <a name="L2">Map geometry
+## <a name="L2"></a>Map [geometry] (#)
+## 2014, The year of [Blue](#)
 
 ## <a name="L3">Projection data points onto map
 ### <a name="L31">Projection of data points to node
