@@ -40,13 +40,14 @@ Welcome to the Elastic Map wiki!
 <b>[References](#L11)<br>
 
 ## <a name="L1">Introduction
-Elastic map is special techniques for the data visualisation and search of nonlinear low dimensional manifolds (dimensionality reduction). Previous version of Elastic maps was developed in 2000 and was widely used in many areas \[[1](#R1)
-1 – 5 \].
+Elastic map is special techniques for the data visualisation and search of nonlinear low dimensional manifolds (dimensionality reduction). Previous version of Elastic maps was developed in 2000 and was widely used in many areas \[[1](#R1), [2](#R2), [3](#R3), [4](#R4), [5](#R5)\].
+
 Presented package ElMap is developed to form nonlinear manifolds by Elastic Map (EM). This document contains theoretical description, user guide and technical description.
-Examples of package usage are presented in the three auxiliary documents
-•	Test of bladder cancer.docx
-•	Test of breast cancer.docx
-•	Test of healthy tissues.docx
+
+Examples of package usage are presented in the three auxiliary pages / documents
+* [Test of bladder cancer ](1)/[Test of bladder cancer.docx](https://github.com/Mirkes/ElMap/blob/master/doc/Test of bladder cancer.docx)
+* Test of breast cancer.docx
+* Test of healthy tissues.docx
 
 
 
@@ -89,7 +90,18 @@ Examples of package usage are presented in the three auxiliary documents
 ### <a name="L103">tri2DMap
 ## <a name="L11">References
 
-## <a name="R1">Akinduko, Ayodeji A., Evgeny M. Mirkes, and Alexander N. Gorban. "SOM: Stochastic initialization versus principal components." Information Sciences(2015), [DOI: 10.1016/j.ins.2015.10.013](http://dx.doi.org/10.1016/j.ins.2015.10.013)
-## <a name="R2">
-## <a name="R3">
-## <a name="R4">
+1. <a name="R1">Gorban, A.N., Zinovyev, A.Y. and Wunsch, D.C., 2003, July. Application of the method of elastic maps in analysis of genetic texts. In Proceedings of the International Joint Conference on Neural Networks, 2003. (Vol. 3, pp. 1826-1831). IEEE. [DOI: 10.1109/ijcnn.2003.1223685 ](https://doi.org/10.1109/ijcnn.2003.1223685 )
+
+1. <a name="R2">Gorban, A. and Zinovyev, A.Y., 2001. Visualization of data by method of elastic maps and its applications in genomics, economics and sociology. [pdf](http://www.ihes.fr/~/zinovyev/papers/M01-36.pdf)
+
+1. <a name="R3">Gorban, A.N. and Zinovyev, A.Y., 2008. Elastic maps and nets for approximating principal manifolds and their application to microarray data visualization. In Principal manifolds for data visualization and dimension reduction (pp. 96-130). Springer, Berlin, Heidelberg. [DOI: 10.1007/978-3-540-73750-6_4 ](https://doi.org/10.1007/978-3-540-73750-6_4 )
+
+1. <a name="R4">Gorban, A.N. and Zinovyev, A.Y., 2001. Method of elastic maps and its applications in data visualization and data modeling. International Journal of Computing Anticipatory Systems, CHAOS, 12, pp.353-369.
+
+1. <a name="R5">Shaban, H. and Tavoularis, S., 2014. Identification of flow regime in vertical upward air–water pipe flow using differential pressure signals and elastic maps. International Journal of Multiphase Flow, 61, pp.62-72. [DOI: 10.1016/j.ijmultiphaseflow.2014.01.009 ](https://doi.org/10.1016/j.ijmultiphaseflow.2014.01.009 )
+
+1. <a name="R6">
+
+1. <a name="R7">
+
+1. <a name="R8">
