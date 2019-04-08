@@ -89,7 +89,7 @@ Examples of package usage are presented in the three auxiliary documents
 ### <a name="L103">tri2DMap
 ## <a name="L11">References
 
-## <a name="R1">
+## <a name="R1">Akinduko, Ayodeji A., Evgeny M. Mirkes, and Alexander N. Gorban. "SOM: Stochastic initialization versus principal components." Information Sciences(2015), [DOI: 10.1016/j.ins.2015.10.013](http://dx.doi.org/10.1016/j.ins.2015.10.013)
 ## <a name="R2">
 ## <a name="R3">
 ## <a name="R4">
