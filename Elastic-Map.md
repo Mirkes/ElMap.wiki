@@ -1,45 +1,54 @@
 Welcome to the Elastic Map wiki!
 
 ## Contents
-<a href="https://github.com/Mirkes/ElMap/wiki/Elastic Map#L1"><b>Introduction</a><br>
-<a href="https://github.com/Mirkes/ElMap/wiki/Elastic Map#L2"><b>Map geometry</a><br>
-<a href="https://github.com/Mirkes/ElMap/wiki/Elastic Map#L3"><b>Projection data points onto map</a><br>
-<a href="https://github.com/Mirkes/ElMap/wiki/Elastic Map#L31"><b>&nbsp;&nbsp;&nbsp;&nbsp;Projection of data points to node</a><br>
-<a href="https://github.com/Mirkes/ElMap/wiki/Elastic Map#L32"><b>&nbsp;&nbsp;&nbsp;&nbsp;Projection of data onto nearest edge</a><br>
-<a href="https://github.com/Mirkes/ElMap/wiki/Elastic Map#L33"><b>&nbsp;&nbsp;&nbsp;&nbsp;Projection of data onto nearest face</a><br>
-<a href="https://github.com/Mirkes/ElMap/wiki/Elastic Map#L4"><b>Fraction of variance unexplained</a><br>
-<a href="https://github.com/Mirkes/ElMap/wiki/Elastic Map#L5"><b>Map extrapolation</a><br>
-<a href="https://github.com/Mirkes/ElMap/wiki/Elastic Map#L51"><b>&nbsp;&nbsp;&nbsp;&nbsp;Extension for OneDMap</a><br>
-<a href="https://github.com/Mirkes/ElMap/wiki/Elastic Map#L52"><b>&nbsp;&nbsp;&nbsp;&nbsp;Extension for rect2DMap</a><br>
-<a href="https://github.com/Mirkes/ElMap/wiki/Elastic Map#L53"><b>&nbsp;&nbsp;&nbsp;&nbsp;Extension for tri2DMap</a><br>
-<a href="https://github.com/Mirkes/ElMap/wiki/Elastic Map#L6"><b>EM (Elastic map)</a><br>
-<a href="https://github.com/Mirkes/ElMap/wiki/Elastic Map#L61"><b>&nbsp;&nbsp;&nbsp;&nbsp;Elastic energy</a><br>
-<a href="https://github.com/Mirkes/ElMap/wiki/Elastic Map#L62"><b>&nbsp;&nbsp;&nbsp;&nbsp;Weighted version</a><br>
-<a href="https://github.com/Mirkes/ElMap/wiki/Elastic Map#L63"><b>&nbsp;&nbsp;&nbsp;&nbsp;&lambda; and &mu; choice</a><br>
-<a href="https://github.com/Mirkes/ElMap/wiki/Elastic Map#L64"><b>&nbsp;&nbsp;&nbsp;&nbsp;PQSQR for data</a><br>
-<a href="https://github.com/Mirkes/ElMap/wiki/Elastic Map#L65"><b>&nbsp;&nbsp;&nbsp;&nbsp;Weighted PQSQ version</a><br>
-<a href="https://github.com/Mirkes/ElMap/wiki/Elastic Map#L66"><b>&nbsp;&nbsp;&nbsp;&nbsp;Function description</a><br>
-<a href="https://github.com/Mirkes/ElMap/wiki/Elastic Map#L7"><b>Data with gaps</a><br>
-<a href="https://github.com/Mirkes/ElMap/wiki/Elastic Map#L71"><b>&nbsp;&nbsp;&nbsp;&nbsp;Representation of incomplete points</a><br>
-<a href="https://github.com/Mirkes/ElMap/wiki/Elastic Map#L72"><b>&nbsp;&nbsp;&nbsp;&nbsp;Distance calculation</a><br>
-<a href="https://github.com/Mirkes/ElMap/wiki/Elastic Map#L73"><b>&nbsp;&nbsp;&nbsp;&nbsp;Learning of map for incomplete data</a><br>
-<a href="https://github.com/Mirkes/ElMap/wiki/Elastic Map#L74"><b>&nbsp;&nbsp;&nbsp;&nbsp;Projection of incomplete points into nodes</a><br>
-<a href="https://github.com/Mirkes/ElMap/wiki/Elastic Map#L75"><b>&nbsp;&nbsp;&nbsp;&nbsp;Projection of incomplete points on edges</a><br>
-<a href="https://github.com/Mirkes/ElMap/wiki/Elastic Map#L76"><b>&nbsp;&nbsp;&nbsp;&nbsp;kNN data repair</a><br>
-<a href="https://github.com/Mirkes/ElMap/wiki/Elastic Map#L77"><b>&nbsp;&nbsp;&nbsp;&nbsp;SVD with gaps</a><br>
-<a href="https://github.com/Mirkes/ElMap/wiki/Elastic Map#L8"><b>Tests</a><br>
-<a href="https://github.com/Mirkes/ElMap/wiki/Elastic Map#L81"><b>&nbsp;&nbsp;&nbsp;&nbsp;Two arcs</a><br>
-<a href="https://github.com/Mirkes/ElMap/wiki/Elastic Map#L82"><b>&nbsp;&nbsp;&nbsp;&nbsp;Two arcs with x and y shift</a><br>
-<a href="https://github.com/Mirkes/ElMap/wiki/Elastic Map#L83"><b>&nbsp;&nbsp;&nbsp;&nbsp;Fragment of sphere</a><br>
-<a href="https://github.com/Mirkes/ElMap/wiki/Elastic Map#L84"><b>&nbsp;&nbsp;&nbsp;&nbsp;Two fragments of sphere</a><br>
-<a href="https://github.com/Mirkes/ElMap/wiki/Elastic Map#L9"><b>Appendix A. Formulas derivation</a><br>
-<a href="https://github.com/Mirkes/ElMap/wiki/Elastic Map#L10"><b>Appendix B. Examples of map descriptions</a><br>
-<a href="https://github.com/Mirkes/ElMap/wiki/Elastic Map#L101"><b>&nbsp;&nbsp;&nbsp;&nbsp;OneDMap</a><br>
-<a href="https://github.com/Mirkes/ElMap/wiki/Elastic Map#L102"><b>&nbsp;&nbsp;&nbsp;&nbsp;rect2DMap</a><br>
-<a href="https://github.com/Mirkes/ElMap/wiki/Elastic Map#L103"><b>&nbsp;&nbsp;&nbsp;&nbsp;tri2DMap</a><br>
-<a href="https://github.com/Mirkes/ElMap/wiki/Elastic Map#L11"><b>References</a><br>
+<b>[Introduction](#L1)<br>
+<b>[Map geometry](#L2)<br>
+<b>[Projection data points onto map](#L3)<br>
+<b>[&nbsp;&nbsp;&nbsp;&nbsp;Projection of data points to node](#L31)<br>
+<b>[&nbsp;&nbsp;&nbsp;&nbsp;Projection of data onto nearest edge](#L32)<br>
+<b>[&nbsp;&nbsp;&nbsp;&nbsp;Projection of data onto nearest face](#L33)<br>
+<b>[Fraction of variance unexplained](#L4)<br>
+<b>[Map extrapolation](#L5)<br>
+<b>[&nbsp;&nbsp;&nbsp;&nbsp;Extension for OneDMap](#L51)<br>
+<b>[&nbsp;&nbsp;&nbsp;&nbsp;Extension for rect2DMap](#L52)<br>
+<b>[&nbsp;&nbsp;&nbsp;&nbsp;Extension for tri2DMap](#L53)<br>
+<b>[EM (Elastic map)](#L6)<br>
+<b>[&nbsp;&nbsp;&nbsp;&nbsp;Elastic energy](#L61)<br>
+<b>[&nbsp;&nbsp;&nbsp;&nbsp;Weighted version](#L62)<br>
+<b>[&nbsp;&nbsp;&nbsp;&nbsp;&lambda; and &mu; choice](#L63)<br>
+<b>[&nbsp;&nbsp;&nbsp;&nbsp;PQSQR for data](#L64)<br>
+<b>[&nbsp;&nbsp;&nbsp;&nbsp;Weighted PQSQ version](#L65)<br>
+<b>[&nbsp;&nbsp;&nbsp;&nbsp;Function description](#L66)<br>
+<b>[Data with gaps](#L7)<br>
+<b>[&nbsp;&nbsp;&nbsp;&nbsp;Representation of incomplete points](#L71)<br>
+<b>[&nbsp;&nbsp;&nbsp;&nbsp;Distance calculation](#L72)<br>
+<b>[&nbsp;&nbsp;&nbsp;&nbsp;Learning of map for incomplete data](#L73)<br>
+<b>[&nbsp;&nbsp;&nbsp;&nbsp;Projection of incomplete points into nodes](#L74)<br>
+<b>[&nbsp;&nbsp;&nbsp;&nbsp;Projection of incomplete points on edges](#L75)<br>
+<b>[&nbsp;&nbsp;&nbsp;&nbsp;kNN data repair](#L76)<br>
+<b>[&nbsp;&nbsp;&nbsp;&nbsp;SVD with gaps](#L77)<br>
+<b>[Tests](#L8)<br>
+<b>[&nbsp;&nbsp;&nbsp;&nbsp;Two arcs](#L8)<br>
+<b>[&nbsp;&nbsp;&nbsp;&nbsp;Two arcs with x and y shift](#L82)<br>
+<b>[&nbsp;&nbsp;&nbsp;&nbsp;Fragment of sphere](#L83)<br>
+<b>[&nbsp;&nbsp;&nbsp;&nbsp;Two fragments of sphere](#L84)<br>
+<b>[Appendix A. Formulas derivation](#L9)<br>
+<b>[Appendix B. Examples of map descriptions](#L10)<br>
+<b>[&nbsp;&nbsp;&nbsp;&nbsp;OneDMap](#L101)<br>
+<b>[&nbsp;&nbsp;&nbsp;&nbsp;rect2DMap](#L102)<br>
+<b>[&nbsp;&nbsp;&nbsp;&nbsp;tri2DMap](#L103)<br>
+<b>[References](#L11)<br>
 
 ## <a name="L1">Introduction
+Elastic map is special techniques for the data visualisation and search of nonlinear low dimensional manifolds (dimensionality reduction). Previous version of Elastic maps was developed in 2000 and was widely used in many areas \[[1](#R1)
+1 – 5 \].
+Presented package ElMap is developed to form nonlinear manifolds by Elastic Map (EM). This document contains theoretical description, user guide and technical description.
+Examples of package usage are presented in the three auxiliary documents
+•	Test of bladder cancer.docx
+•	Test of breast cancer.docx
+•	Test of healthy tissues.docx
+
+
 
 ## <a name="L2">Map geometry
 
@@ -79,3 +88,8 @@ Welcome to the Elastic Map wiki!
 ### <a name="L102">rect2DMap
 ### <a name="L103">tri2DMap
 ## <a name="L11">References
+
+## <a name="R1">
+## <a name="R2">
+## <a name="R3">
+## <a name="R4">
