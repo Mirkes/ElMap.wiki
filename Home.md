@@ -47,7 +47,7 @@ Presented package ElMap is developed to form nonlinear manifolds by Elastic Map 
 Examples of package usage are presented in the three auxiliary pages / documents
 * [Test of bladder cancer ](1)/[Test of bladder cancer.docx](https://github.com/Mirkes/ElMap/blob/master/doc/Test of bladder cancer.docx)
 * Test of breast cancer.docx
-* Test of healthy tissues.docx
+* [Test of healthy tissues database](./Test_of_healthy_tissues_database)/Test of healthy tissues.docx
 
 
 
