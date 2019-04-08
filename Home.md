@@ -92,35 +92,63 @@ Each map must be descendant of MapGeometry class and must include following prop
 
 **Disp** is dispersion measure for PQSQ approach \[[6](#R6)\]. To calculate disp we have to calculate distance from each data point to the nearest initial node and then take maximum of these distances.
 
-Preproc is true if data were preprocessed.
-Means can be empty if preproc is false and contains mean of data otherwise.
-PCs can be empty if preproc is false and contains set of PCs otherwise.
+**Preproc** is true if data were preprocessed.
+
+**Means** can be empty if **preproc** is false and contains mean of data otherwise.
+
+**PCs** can be empty if **preproc** is false and contains set of PCs otherwise.
+
 Each map must provide following methods.
+
 Constructor is method to create map. Constructor creates arrays of nodes, edges and ribs and defines internal coordinates of nodes. Name of constructor is map dependent. Constructor’s input arguments are map dependent too.
-Init is the method of map initialization. This method perform required data preprocessing (see methods “preprocessDataInit” and “preprocessDataInit”). This method defines an initial mapped coordinates. In accordance of results of paper [1] three methods have to be implemented by each map: random initialization, random selection and principal component initialization. Input arguments of this method are set of data points and type of initialization. Default version of this method is implemented in the MapGeometry class.
-Project is the method to calculate projection of data point (points) into map. There are d+1 types of projection for d dimensional map: 0 means projection into nearest node of map, 1 means projection onto nearest edge of map, 2 means projection onto nearest face of map. Projection can be calculated in the internal or mapped coordinates. There are three input arguments for this method: set of point to project, type of projection (integer number) and coordinates space for projection: ‘internal’ or ‘mapped’. MapGeometry class implements this method for the types 0, 1 and 2. Main functionality of this method is implemented in the function ProjectPrim.
-getFaces is optional method. It must be implemented by MapGeometry descendant for projection onto faces. Each face is the set of three nodes. This method cannot be implemented for one dimensional map.
-extendPrim is primitive method to extrapolate map to reduce border effect. This method is used by extend method of MapGeometry class and is map specific.
-getBorder is method to form list of border nodes. This function is map specific.
-Following methods is provided by the MapGeometry class:
-getDimension is method to get map dimension.
-getInternalCoordinates is method to access the internal coordinates of map.
-getMappedCoordinates is method to access the mapped coordinates of map.
-getLinks is method to access edges of map.
-getRibs is method to access ribs of map.
-preprocessDataInit is the method to preprocess data. User can specify number of the first principal components to use. Otherwise, if number of data points is less than dimension of data space, then the first number of points minus one principal components are used to preprocess data. Principal components are calculated ones in this method. 
-preprocessData is preprocess data if preprocessDataInit method created nonempty preprocessing. 
+
+**Init** is the method of map initialization. This method perform required data preprocessing (see methods **preprocessData** and **preprocessDataInit**). This method defines an initial mapped coordinates. In accordance of results of paper [1] three methods have to be implemented by each map: random initialization, random selection and principal component initialization. Input arguments of this method are set of data points and type of initialization. Default version of this method is implemented in the MapGeometry class.
+
+**Project** is the method to calculate projection of data point (points) into map. There are d+1 types of projection for d dimensional map: 0 means projection into nearest node of map, 1 means projection onto nearest edge of map, 2 means projection onto nearest face of map. Projection can be calculated in the internal or mapped coordinates. There are three input arguments for this method: set of point to project, type of projection (integer number) and coordinates space for projection: ‘internal’ or ‘mapped’. **MapGeometry** class implements this method for the types 0, 1 and 2. Main functionality of this method is implemented in the function **ProjectPrim**.
+
+**getFaces** is optional method. It must be implemented by **MapGeometry** descendant for projection onto faces. Each face is the set of three nodes. This method cannot be implemented for one dimensional map.
+
+**extendPrim** is primitive method to extrapolate map to reduce border effect. This method is used by extend method of **MapGeometry** class and is map specific.
+
+**getBorder** is method to form list of border nodes. This function is map specific.
+
+Following methods is provided by the **MapGeometry** class:
+
+**getDimension** is method to get map dimension.
+
+**getInternalCoordinates** is method to access the internal coordinates of map.
+
+**getMappedCoordinates** is method to access the mapped coordinates of map.
+
+**getLinks** is method to access edges of map.
+
+**getRibs** is method to access ribs of map.
+
+**preprocessDataInit** is the method to preprocess data. User can specify number of the first principal components to use. Otherwise, if number of data points is less than dimension of data space, then the first number of points minus one principal components are used to preprocess data. Principal components are calculated ones in this method. 
+
+**preprocessData** performs data preprocessing if **preprocessDataInit** method created nonempty preprocessing. 
 getDisp is method to access disp field of map.
-associate is method to find nearest node for each data point. This method returns the number of nearest node and squared distance to it.
-borderCases is method to calculate fraction of data points which are projected into border nodes (see “Map extrapolation”).
-extend is method to extrapolate maps without training. This method used extendPrim method of descendant.
-FVU is method to calculate Fraction of variance unexplained.
-putMapped is method to put fitted mapped coordinates to the map.
+
+**associate** is method to find nearest node for each data point. This method returns the number of nearest node and squared distance to it.
+
+**borderCases** is method to calculate fraction of data points which are projected into border nodes (see “Map extrapolation”).
+
+**extend** is method to extrapolate maps without training. This method used extendPrim method of descendant.
+
+**FVU** is method to calculate Fraction of variance unexplained.
+
+**putMapped** is method to put fitted mapped coordinates to the map.
 
 
 
 ## <a name="L3">Projection data points onto map
+For each map we can consider several types of projections: projection into nearest node, projection onto nearest edge or face. In this section all formulas which are necessary for projection calculation are derived.
+
 ### <a name="L31">Projection of data points to node
+It is the simplest type of projection. Method calculates distances from each data points to each map node and selects the node with least distance for each data point. Examples of visualization of this type of projection are presented in Figure 2. Number of points which are projected to the same node is presented by size of circle.
+
+<img height=550 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/fig2.png"/>
+
 ### <a name="L32">Projection of data onto nearest edge
 ### <a name="L33">Projection of data onto nearest face
 
