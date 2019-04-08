@@ -49,9 +49,17 @@ Examples of package usage are presented in the three auxiliary pages / documents
 * [Test of breast cancer](./Test-on-Breast-cancer-database) /[Test of breast cancer.docx](https://github.com/Mirkes/ElMap/blob/master/doc/Test%20of%20breast%20cancer.docx)
 * [Test of healthy tissues database](./Test-on-healthy-tissues-database) / [Test of healthy tissues.docx](https://github.com/Mirkes/ElMap/blob/master/doc/Test%20of%20healthy%20tissues.docx)
 
-
+Additional information for data imputation is presented in [Data Imputation repository](https://github.com/Mirkes/DataImputation/blob/master/doc/Data%20imputation%20for%20visualisation.docx).
 
 ## <a name="L2">Map geometry
+Package developed for 1D and 2D maps. It is possible to use maps with more than two dimensions but this functionality is not basic. This class is basic class of package because EM are the techniques to fit map for data only.
+
+There is only one type of 1D maps: piecewise linear (Figure 1a).
+![1D map](../wikiFigures/fig1a.png)
+
+It is possible to construct many different 2D maps. ElMap includes two standard 2D maps: rectangular (Figure 1b) and triangular (Figure 1c). Package also contains possibility to add user implemented map with arbitrary structure.
+
+
 
 ## <a name="L3">Projection data points onto map
 ### <a name="L31">Projection of data points to node
