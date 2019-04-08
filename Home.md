@@ -45,9 +45,9 @@ Elastic map is special techniques for the data visualisation and search of nonli
 Presented package ElMap is developed to form nonlinear manifolds by Elastic Map (EM). This document contains theoretical description, user guide and technical description.
 
 Examples of package usage are presented in the three auxiliary pages / documents
-* [Test of bladder cancer ](1)/[Test of bladder cancer.docx](https://github.com/Mirkes/ElMap/blob/master/doc/Test of bladder cancer.docx)
-* Test of breast cancer.docx
-* [Test of healthy tissues database](./Test-of-healthy-tissues-database) / Test of healthy tissues.docx
+* [Test of bladder cancer ](./Test-on-Bladder-cancer-database)/[Test of bladder cancer.docx](https://github.com/Mirkes/ElMap/blob/master/doc/Test of bladder cancer.docx)
+* [Test of breast cancer](./Test-on-Breast-cancer-database) /[Test of breast cancer.docx](https://github.com/Mirkes/ElMap/blob/master/doc/Test of breast cancer.docx)
+* [Test of healthy tissues database](./Test-of-healthy-tissues-database) / [Test of healthy tissues.docx](https://github.com/Mirkes/ElMap/blob/master/doc/Test of healthy tissues.docx)
 
 
 
