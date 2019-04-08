@@ -56,12 +56,17 @@ Package developed for 1D and 2D maps. It is possible to use maps with more than 
 
 There is only one type of 1D maps: piecewise linear (Figure 1a).
 
-<img height=25 src="//github.com/Mirkes/ElMap/tree/master/wikiFigures/fig1a.png"/>
+<img height=50 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/fig1a.png"/>
 
+It is possible to construct many different 2D maps. ElMap includes two standard 2D maps: rectangular (Figure 1b)
 
-![1D map](https://github.com/Mirkes/ElMap/tree/master/wikiFigures/fig1a.png)
+<img height=50 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/fig1a.png"/>
 
-It is possible to construct many different 2D maps. ElMap includes two standard 2D maps: rectangular (Figure 1b) and triangular (Figure 1c). Package also contains possibility to add user implemented map with arbitrary structure.
+and triangular (Figure 1c). 
+
+<img height=50 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/fig1a.png"/>
+
+Package also contains possibility to add user implemented map with arbitrary structure.
 
 
 
