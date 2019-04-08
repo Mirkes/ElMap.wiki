@@ -55,10 +55,7 @@ Additional information for data imputation is presented in [Data Imputation repo
 Package developed for 1D and 2D maps. It is possible to use maps with more than two dimensions but this functionality is not basic. This class is basic class of package because EM are the techniques to fit map for data only.
 
 There is only one type of 1D maps: piecewise linear (Figure 1a).
-![1D map](../wikiFigures/fig1a.png)
-
-
-[1D map](../tree/master/wikiFigures/fig1a.png)
+![1D map](../tree/master/wikiFigures/fig1a.png)
 
 It is possible to construct many different 2D maps. ElMap includes two standard 2D maps: rectangular (Figure 1b) and triangular (Figure 1c). Package also contains possibility to add user implemented map with arbitrary structure.
 
