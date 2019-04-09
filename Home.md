@@ -152,9 +152,9 @@ It is the simplest type of projection. Method calculates distances from each dat
 Figure 2. Examples of data points projection to the nearest node: top row contains graphs in the original space and bottom row contains corresponding graphs in the internal coordinates; left column presents the one dimensional map, central column presents rectangular 2D map and right column presents the triangular 2D map.
 
 ### <a name="L32">Projection of data onto nearest edge
-It is important to stress that globally nearest edge sometimes does not contain nearest node (see Figure 3). It is rare case. We consider the projection of point to globally nearest edge. Let us consider data point d and edge defined by two nodes x<sub>0</sub>,x<sub>1</sub>. Mapped coordinates of these nodes we denote y<sub>0</sub>,y<sub>1</sub>. See Figure 4 for calculation illustration. Projection to line which contain the edge (y<sub>0</sub>,y<sub>1</sub> ) can be written as convex combination of the nodes which define this edge:
+It is important to stress that globally nearest edge sometimes does not contain nearest node (see Figure 3). It is rare case. We consider the projection of point to globally nearest edge. Let us consider data point d and edge defined by two nodes _x<sub>0</sub>,x<sub>1</sub>_. Mapped coordinates of these nodes we denote _y<sub>0</sub>,y<sub>1</sub>_. See Figure 4 for calculation illustration. Projection to line which contain the edge (_y<sub>0</sub>,y<sub>1</sub>_) can be written as convex combination of the nodes which define this edge:
 
-(1)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;d'=ay<sub>0</sub>+(1-a)y<sub>1</sub>.
+(1)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_d'=ay<sub>0</sub>+(1-a)y<sub>1</sub>_.
 
 <img height=100 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/fig3.png"/>
 
@@ -164,7 +164,7 @@ Figure 3
 
 Figure 4
 
-Interior of the edge is defined by inequality 0&le;a&le;1. Let us find projection of arbitrary point d:
+Interior of the edge is defined by inequality 0&le;_a_&le;1. Let us find projection of arbitrary point _d_:
 
 <img height=70 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/form003.png"/>
 
@@ -176,11 +176,11 @@ where (∙,∙) is the scalar or dot product of two vectors.
 
 We are interested in the internal points only. Case where a<0 corresponds to Figure 4b and case where a>1 corresponds to Figure 4c. It means that we have to adjust calculated parameter:
 
-(3)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;a_n=max⁡(0,min⁡(1,a)).
+(3)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_a<sub>n</sub>_=max⁡(0,min⁡(1,_a_)).
 
 To calculate distance we can use formula
 
-(4)&nbsp;&nbsp;&nbsp;&nbsp;dist<sup>2</sup>(d,d')=(d-y<sub>1</sub>,d-y<sub>1</sub> )+(a<sub>n</sub><sup>2</sup>-2aa<sub>n</sub> )(y<sub>0</sub>-y<sub>1</sub>,y<sub>0</sub>-y<sub>1</sub>).
+(4)&nbsp;&nbsp;&nbsp;&nbsp;dist<sup>2</sup>_(d,d')=(d-y<sub>1</sub>,d-y<sub>1</sub> )+(a<sub>n</sub><sup>2</sup>-2aa<sub>n</sub>)(y<sub>0</sub>-y<sub>1</sub>,y<sub>0</sub>-y<sub>1</sub>)_.
 
 The general algorithm is:
 1. Calculate parameters of projections by formula (2).
@@ -196,6 +196,39 @@ Examples of projection of data points into nearest edge are presented in figure 
 Figure 5. Examples of data point projection to the nearest node: top row contains graphs in the original space and bottom row contains corresponding graphs in the internal coordinates; left column presents the one dimensional map, central column presents rectangular 2D map and right column presents the triangular 2D map.
 
 ### <a name="L33">Projection of data onto nearest face
+Projection onto nearest face is not defined for all map geometries. To use this option used map geometry must implement method getFaces. Two of three standard map geometries are implemented it. For tri2DMap each triangle is a face. For rect2DMap faces are presented in the Figure 6.
+
+| <img height=150 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/fig6.png"/> | <img height=150 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/fig7.png"/> |
+| --- | --- |
+| Figure 6. Faces for the rectangular 2D map. | Figure 7. Baricentric coordinates in triangle. |
+
+Let us implement barycentric coordinates (see Figure 7). We need to find the point _d'_ in the triangle _y<sub>0</sub>,y<sub>1</sub>,y<sub>2</sub>_ which is nearest to the point d. Barycentric coordinates of point _d'_ are (a<sub>0</sub>,a<sub>1</sub>,a<sub>2</sub> ):
+
+_d'=a<sub>0</sub>y<sub>0</sub>+a<sub>1</sub>y<sub>1</sub>+a<sub>2</sub>y<sub>2</sub>_.
+
+For barycentric coordinates there is restriction
+
+_a<sub>0</sub>+a<sub>1</sub>+a<sub>2</sub>_=1.
+
+Squared distance between points _d_ and _d'_ is:
+
+<img height=150 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/form005.png"/>
+
+To find the required values of _(a<sub>0</sub>, a<sub>1</sub>, a<sub>2</sub>)_ we need to find the minimum of squared distance. To do it differentiate squared distance with respect to _a<sub>0</sub>_ and _a<sub>1</sub>_:
+
+<img height=150 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/form006.png"/>
+
+We can rewrite these equations as
+
+<img height=150 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/form007.png"/>
+
+By using the dot product we can rewrite the last equations as
+
+<img height=150 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/form008.png"/>
+
+We apply Cramer formula to solve this system of linear equations:
+
+<img height=150 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/form009.png"/>
 
 ## <a name="L4">Fraction of variance unexplained
 ## <a name="L5">Map extrapolation
