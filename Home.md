@@ -509,7 +509,58 @@ Since we want to have equal energy we can write
 <img height=46 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/form03116.png"/>
 
 ### <a name="L64">PQSQR for data
+In the elastic energy formula (17) the sum of squared distances is used for description of data approximation. Sometimes such approach is too sensitive to outliers and usage of Manhattan distance is recommended by many researchers. Unfortunately, usage of any metrics exclude Euclidean requires huge amount of computations. From the other side recently [6] was developed method allows quickly search minimum of arbitrary sub quadratic function.
+
+We have following values specified by user:
+
+1. Set of intervals _[r<sub>i-1</sub>,r<sub>i</sub>),i=1,&hellip;,p+1,r<sub>0</sub>=0<r<sub>1</sub><&hellip;<r<sub>p</sub><r<sub>p+1</sub>=&infin;_.
+
+1. Majorante function _f(x)&ge;u(x)_.
+
+For each interval it is necessary to calculate coefficients of sub quadratic function with property
+
+_u(d)={a<sub>q</sub>d<sup>2</sup>+b<sub>q</sub>,r<sub>q-1</sub>&le;d&le;r<sub>q</sub>_. 
+
+To minimise difference of functions _u_ and _f_ under condition _f(x)&ge;u(x)_ it is necessary to put _u(r<sub>i</sub>)=f(r<sub>i</sub>)_.
+
+Let us calculate coefficients for arbitrary interval q:
+
+<img height=91 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/form03199.png"/>
+
+For the border cases we have
+
+<img height=134 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/form031999.png"/>
+
+Now we can rewrite data term (17) of energy function as 
+
+<img height=72 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/form032.png"/>
+
+Let us calculate derivative
+
+<img height=179 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/form033.png"/>
+
+where _q<sub>j</sub>_ is defined by inequality _r<sub>q<sub>j-1</sub></sub>&le;&Vert;d<sub>j</sub>-n<sub>i</sub>&Vert;<r<sub>q<sub>j</sub></sub>_.
+
+Now we can rewrite matrix _A_ as
+
+<img height=88 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/form034.png"/>
+
+Matrix _F_ can be written as
+
+<img height=88 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/form035.png"/>
+
 ### <a name="L65">Weighted PQSQ version
+According to subsections “[Weighted version](#L62)” and “[PQSQR for data](#L64)” we can rewrite matrices _A_ and _F_ as
+
+<img height=86 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/form036.png"/>
+
+and
+
+<img height=89 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/form037.png"/>
+
+As we can see these formulas are almost the same as (30) and (31) with recalculation of weights as _w<sub>k</sub>'=w<sub>k</sub>a<sub>q<sub>k</sub></sub>_, but without recalculation of normalisation term
+<img height=28 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/form0371.png"/>.
+
 ### <a name="L66">Function description
 ## <a name="L7">Data with gaps
 ### <a name="L71">Representation of incomplete points
@@ -541,7 +592,7 @@ Since we want to have equal energy we can write
 
 1. <a name="R5">Shaban, H. and Tavoularis, S., 2014. Identification of flow regime in vertical upward air–water pipe flow using differential pressure signals and elastic maps. International Journal of Multiphase Flow, 61, pp.62-72. [DOI: 10.1016/j.ijmultiphaseflow.2014.01.009 ](https://doi.org/10.1016/j.ijmultiphaseflow.2014.01.009 )
 
-1. <a name="R6">6.	Gorban, A.N., Mirkes, E.M. and Zinovyev, A., 2018, July. Data analysis with arbitrary error measures approximated by piece-wise quadratic PQSQ functions. In 2018 International Joint Conference on Neural Networks (IJCNN) (pp. 1-8). IEEE. [DOI: 10.1109/ijcnn.2018.8489568 ](https://doi.org/10.1109/ijcnn.2018.8489568 )
+1. <a name="R6">Gorban, A.N., Mirkes, E.M. and Zinovyev, A., 2018, July. Data analysis with arbitrary error measures approximated by piece-wise quadratic PQSQ functions. In 2018 International Joint Conference on Neural Networks (IJCNN) (pp. 1-8). IEEE. [DOI: 10.1109/ijcnn.2018.8489568 ](https://doi.org/10.1109/ijcnn.2018.8489568 )
 
 
 1. <a name="R7">Akinduko, Ayodeji A., Evgeny M. Mirkes, and Alexander N. Gorban. "SOM: Stochastic initialization versus principal components." Information Sciences(2015), [DOI: 10.1016/j.ins.2015.10.013](http://dx.doi.org/10.1016/j.ins.2015.10.013)
