@@ -102,7 +102,7 @@ Each map must provide following methods.
 
 Constructor is method to create map. Constructor creates arrays of nodes, edges and ribs and defines internal coordinates of nodes. Name of constructor is map dependent. Constructor’s input arguments are map dependent too.
 
-**Init** is the method of map initialization. This method perform required data preprocessing (see methods **preprocessData** and **preprocessDataInit**). This method defines an initial mapped coordinates. In accordance of results of paper [1] three methods have to be implemented by each map: random initialization, random selection and principal component initialization. Input arguments of this method are set of data points and type of initialization. Default version of this method is implemented in the MapGeometry class.
+**Init** is the method of map initialization. This method perform required data preprocessing (see methods **preprocessData** and **preprocessDataInit**). This method defines an initial mapped coordinates. In accordance of results of paper [7] three methods have to be implemented by each map: random initialization, random selection and principal component initialization. Input arguments of this method are set of data points and type of initialization. Default version of this method is implemented in the MapGeometry class.
 
 **Project** is the method to calculate projection of data point (points) into map. There are d+1 types of projection for d dimensional map: 0 means projection into nearest node of map, 1 means projection onto nearest edge of map, 2 means projection onto nearest face of map. Projection can be calculated in the internal or mapped coordinates. There are three input arguments for this method: set of point to project, type of projection (integer number) and coordinates space for projection: ‘internal’ or ‘mapped’. **MapGeometry** class implements this method for the types 0, 1 and 2. Main functionality of this method is implemented in the function **ProjectPrim**.
 
@@ -212,27 +212,58 @@ _a<sub>0</sub>+a<sub>1</sub>+a<sub>2</sub>_=1.
 
 Squared distance between points _d_ and _d'_ is:
 
-<img height=150 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/form005.png"/>
+<img height=70 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/form005.png"/>
 
 To find the required values of _(a<sub>0</sub>, a<sub>1</sub>, a<sub>2</sub>)_ we need to find the minimum of squared distance. To do it differentiate squared distance with respect to _a<sub>0</sub>_ and _a<sub>1</sub>_:
 
-<img height=150 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/form006.png"/>
+<img height=250 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/form006.png"/>
 
 We can rewrite these equations as
 
-<img height=150 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/form007.png"/>
+<img height=130 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/form007.png"/>
 
 By using the dot product we can rewrite the last equations as
 
-<img height=150 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/form008.png"/>
+<img height=45 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/form008.png"/>
 
 We apply Cramer formula to solve this system of linear equations:
 
-<img height=150 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/form009.png"/>
+<img height=100 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/form009.png"/>
+
+
+Barycentric coordinates system allows us to recognise cases when projection point is located out of face but cannot help us to improve this situation. It means that we have to calculate projection onto face plane and onto each edge by usage the formula (2) for each edge. Let us denote 
+
+_y<sub>20</sub>=y<sub>2</sub>-y<sub>0</sub>, y<sub>21</sub>=y<sub>2</sub>-y<sub>1</sub>, y<sub>10</sub>=y<sub>1</sub>-y<sub>0</sub>_.
+
+In this case we can write the coefficients for projections for each edge as
+
+<img height=150 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/form010.png"/>
+
+Coefficients of projection onto face can be rewritten as
+
+<img height=100 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/form011.png"/>
+
+After calculation the values (5) – (9) we calculate normalized values
+
+<img height=80 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/form012.png"/>
+
+and
+
+<img height=100 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/form013.png"/>
+
+Now we can calculate the distance:
+
+<img height=50 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/form014.png"/>
+
+Examples of data points’ projection onto nearest face are presented in Figure 8.
+
+<img height=550 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/fig8.png"/>
+
+Figure 8. Examples of data points’ projection to the nearest face: top row contains graphs in the original space and bottom row contains corresponding graphs in the internal coordinates; left column presents the rectangular 2D map and right column presents the triangular 2D map.
 
 ## <a name="L4">Fraction of variance unexplained
 ## <a name="L5">Map extrapolation
-### <a name="L51">Extension for OneDMap
+### <a name="L51">Extension for /OneDMap
 ### <a name="L52">Extension for rect2DMap
 ### <a name="L53">Extension for tri2DMap
 ## <a name="L6">EM (Elastic map)
@@ -275,7 +306,17 @@ We apply Cramer formula to solve this system of linear equations:
 1. <a name="R6">6.	Gorban, A.N., Mirkes, E.M. and Zinovyev, A., 2018, July. Data analysis with arbitrary error measures approximated by piece-wise quadratic PQSQ functions. In 2018 International Joint Conference on Neural Networks (IJCNN) (pp. 1-8). IEEE. [DOI: 10.1109/ijcnn.2018.8489568 ](https://doi.org/10.1109/ijcnn.2018.8489568 )
 
 
-1. <a name="R7">
+1. <a name="R7">Akinduko, Ayodeji A., Evgeny M. Mirkes, and Alexander N. Gorban. "SOM: Stochastic initialization versus principal components." Information Sciences(2015), [DOI: 10.1016/j.ins.2015.10.013](http://dx.doi.org/10.1016/j.ins.2015.10.013)
 
-1. <a name="R8">
+1. <a name="R8">Dobson, Annette J., and Adrian Barnett. An introduction to generalized linear models. CRC press, 2008. 
+[DOI: 10.1002/pst.486](https://doi.org/10.1002/pst.486)
 
+1. <a name="R9">
+
+1. <a name="R10">
+
+1. <a name="R11">
+
+1. <a name="R12">
+
+1. <a name="R13">
