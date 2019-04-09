@@ -337,9 +337,77 @@ Table 2. Fraction of border cases for example of tri2DMap
 
 It is very intrigue that for triangular map number of extension to provide the same fraction of border cases is significantly greater. This is effect of different extension rate in different directions: the first map in Figure 13 has 10 rows and 10 nodes in the bottom row but the last map has 32 rows and 21 nodes in the bottom row.
 
-
 ## <a name="L6">EM (Elastic map)
+EM is function which fit parameters of elastic map. Elastic map is introduced in paper [1] and detailed description is contained in [2]. The main idea of this approach is to search map as solution of optimization problem.
+
 ### <a name="L61">Elastic energy
+Let us have set of data points _d<sub>i</sub>, i=1,&hellip;,N_ in _D_ dimensional space and map which contains _K_ nodes _n<sub>i</sub>,i=1,&hellip;,K_ which connected by edges _e<sub>i</sub>=(e<sub>i0</sub>,e<sub>i1</sub>), i=1,&hellip;,E_, where _e<sub>ij</sub>_ are number of node. Edges form ribs _r<sub>i</sub>=(r<sub>i0</sub>,r<sub>i1</sub>,r<sub>i2</sub>), i=1,&hellip;,R,_ where _r<sub>ij</sub> are number of node.
+
+Our goal is to find map which (i) accurately approximate data and (ii) is smooth. To formalize the first requirement we can consider projection of each data point into nearest node and require the minimization of sum of squared distances between data points and projection of data points:
+
+<img height=70 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/form019.png"/>
+
+where _n(d)_ is the node which is nearest to point _d_.
+
+To formalize the requirement for map to be ‘smooth’ we can penalize disturbance of smoothness. Let us use metaphor of elasticity: we have to forbid ‘big’ tension of edges and ‘big’ bending of ribs. For the first purpose we introduce stretching energy term:
+
+<img height=70 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/form020.png"/>
+
+where &lambda;>0 is stretching modulo. To prevent the big bending we introduce bending energy term:
+
+<img height=70 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/form021.png"/>
+
+where &mu;>0 is bending modulo. Combination of data approximation term (17), stretching term (18) and bending term (19) forms elastic energy of map:
+
+_U=U<sub>d</sub>+U<sub>e</sub>+U<sub>r</sub>_.&nbsp;&nbsp;&nbsp;&nbsp;(20)
+
+To find the best map we need to find minimum of function (20). Minimum of function (20) can be found by two step procedure
+
+1. Association. Find the nearest nodes _n(d)_ for each point _d_ for fixed nodes.
+
+2. Minimization. Minimize energy (20) for fixed set of _n(d)_.
+
+These two steps are repeated several times until the set of _n(d)_ for two association steps become the same. It simple to prove that algorithm converges. The energy (20) is nonnegative. Let us consider the values of energy for two steps. Let us have value _V<sub>0</sub>_ and set of _n(d)_ after the association step. The following step is minimization of energy. It means that value _V<sub>1</sub>_ of energy after this step can be less or equal to _V<sub>0</sub>_. If _V<sub>1</sub>=V<sub>0</sub>_ then location of nodes does not change and set of new nearest nodes _n'(d)_ is the same. It means that algorithm converged. If _V<sub>1</sub><V<sub>0</sub>_ then part of new nearest nodes _n'(d)_ is different. Let us compare the energy value _V<sub>2</sub>_ after the finding of new set of nearest nodes _n'(d)_ with _V<sub>1</sub>_. Step of association of data points with nearest nodes does not change terms _U<sub>e</sub>_ and _U<sub>r</sub>_. It means that difference between _V<sub>1</sub>_ and _V<sub>2</sub>_ is in the term _U<sub>d</sub>_ only. Let us select data point _d_ such that _n(d)&ne;n'(d)_. Since _n'(d)_ is nearest node to the point _d_ we have _&Vert;d-n(d)&Vert;<sup>2</sup>>&Vert;d-n'(d)&Vert;<sup>2</sup>_. The same inequality holds for all d such that _n(d)&ne;n'(d)_. For all data points _d_ such that _n(d)=n'(d)_ we have equality _&Vert;d-n(d)&Vert;<sup>2</sup>=&Vert;d-n'(d)&Vert;<sup>2</sup>_. _V<sub>1</sub>_ contains summands _&Vert;d-n(d)&Vert;<sup>2</sup>_ and _V<sub>2</sub>_ contains summands _&Vert;d-n' (d)&Vert;<sup>2</sup>_. It means that _V<sub>2</sub><V<sub>1</sub>_ if at least for one data point _d_ we have _n(d)&ne;n'(d)_. If there is no points which change nearest node then algorithm converged. Finally we proved that for each step of algorithm value of energy becomes less or equal to the value of energy before this step and equality of energy values before and after step means that algorithm converged. Value of energy is restricted by zero. Number of possible sets _n(d)_ is finite. It means that algorithm will be stopped after finite number of steps.
+
+Step of data points association with nearest nodes requires calculation of distances between each data point and each nodes and selection of minimum for each data point.
+
+The minimum of energy for fixed association can be found by differentiation of energy (20) with respect to each _j_ coordinate of each _i_ node:
+
+<img height=55 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/form022.png"/>
+
+Let us consider each term separately. For data approximation term we have
+
+<img height=89 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/form023.png"/>
+
+For stretching term we have
+
+<img height=86 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/form024.png"/>
+
+For bending term we have
+
+<img height=174 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/form025.png"/>
+
+We can see that equation (21) can be written as system of linear algebraic equations
+_(A+&lambda;B+&mu;C)n=F,&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_(25)
+
+where _K_ by _K_ matrices _A, B, C_ correspond to data approximation, stretching and bending terms correspondingly, _n_ is matrix each row of which is coordinates of one node and _F_ is matrix with _K_ rows and _D_ columns. It is important that matrices _B_ and _C_ are data independent and can be calculated once. Matrix _A_ is data dependent and must be recalculated after each association step. All coordinates of nodes are independent.
+
+Let us denote _N<sub>i</sub>_ the number of data points which are associated with node _n<sub>i</sub>_. Then we can write matrix _A_:
+
+<img height=50 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/form026.png"/>
+
+Matrix _F_ can be written as
+
+<img height=86 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/form027.png"/>
+
+Matrix _B_ can be calculated iteratively. Put _b<sub>ij</sub>=0,&forall;i,j=1,&hellip;,K_. For each edge _e<sub>i</sub>_ perform modification of matrix:
+
+<img height=112 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/form0270.png"/>
+
+Matrix _C_ can be calculated iteratively. Put _c<sub>ij</sub>=0,&forall;i,j=1,&hellip;,K_ For each rib _r<sub>i</sub>_ perform modification of matrix:
+
+<img height=242 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/form0271.png"/>
+
 ### <a name="L62">Weighted version
 ### <a name="L63">&lambda; and &mu; choice
 ### <a name="L64">PQSQR for data
