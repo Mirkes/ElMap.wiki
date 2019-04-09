@@ -409,7 +409,105 @@ Matrix _C_ can be calculated iteratively. Put _c<sub>ij</sub>=0,&forall;i,j=1,&h
 <img height=242 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/form0271.png"/>
 
 ### <a name="L62">Weighted version
+Data points can have weights _w<sub>i</sub>_. In this case data term of energy has kind:
+
+<img height=73 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/form028.png"/>
+
+Derivative of this function is 
+
+<img height=86 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/form029.png"/>
+
+Matrices _A_ and _F_ can be rewritten in the form
+
+<img height=87 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/form030.png"/>
+ 
+and
+
+<img height=87 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/form031.png"/>
+
 ### <a name="L63">&lambda; and &mu; choice
+Selection of appropriate values of &lambda; and &mu; is very important problem.
+
+It looks like reasonable to have the same stretching energy for maps with different number of nodes. Let us consider map with one edge of length _s_. Stretching energy of this map is
+
+<img height=30 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/form0310.png"/>
+
+Let us split this edge into m smaller equal edges. Then we can write
+
+<img height=68 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/form0311.png"/>
+
+Since we want to have the same energy we can write:
+
+<img height=50 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/form0312.png"/>
+
+This means that if we define stretch modulo for one fragment as _&lambda;_ then for chain of _m_ edges we have to use modulo _m&lambda;_.
+
+Let us require to have the same bending energy for maps with different number of nodes. Let us consider two maps for the circle (see Figure 14).
+
+<img height=174 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/fig14.png"/>
+
+Figure 14. Two maps for fragment of circle with two (a and c) and four (b) edges
+
+Let us denote the coordinates of three points in the left figure as (-1,0),(0,_h_),(1,0). In this case bending elastic energy is
+
+<img height=36 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/form0313.png"/>
+
+Let us calculate the altitude of left (right) triangle in the right figure. To calculate it we can use formula of length of chord: 
+
+<img height=45 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/form0314.png"/>
+
+where _&alpha;_ is central angle for chord and _R_ is radius. For chord from the first point to the last point we can write
+
+<img height=45 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/form0315.png"/>
+
+Then we can write 
+
+<img height=33 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/form03151.png"/>
+
+Since we know that angle _&alpha;_ is positive and small enough we can find _R_ and _&alpha;_:
+
+<img height=116 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/form0316.png"/>
+
+Required altitude can be found as
+
+<img height=45 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/form0317.png"/>
+
+We also know that 
+
+<img height=74 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/form0318.png"/>
+
+Now we can calculate
+
+<img height=279 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/form0319.png"/>
+
+We know that for any reasonable situations _h_&Lt;1. This means that we can estimate <img height=24 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/form03191.png"/>. Now we can write
+
+<img height=48 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/form03110.png"/>
+
+For the second map we have three equal summands in bending energy:
+
+<img height=49 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/form03111.png"/>
+
+We want to have equal energies. This means 
+
+<img height=49 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/form03112.png"/>
+
+Let us generalise the last formula. First of all, formula 
+
+<img height=37 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/form03113.png"/>
+
+ is correct for all case of _h<sub>m</sub>_ which is small relatively length of edge. Now let us calculate energies for chain of _m_ edges of equal length. This chain contains _m_-1 ribs and has energy
+
+<img height=29 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/form03114.png"/>
+
+Now let us split each edge in two equal edges by analogy of Figure 14. In this case we have chain with _2m_-1 ribs end energy
+
+<img height=50 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/form03115.png"/>
+
+Since we want to have equal energy we can write
+
+<img height=46 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/form03116.png"/>
+
 ### <a name="L64">PQSQR for data
 ### <a name="L65">Weighted PQSQ version
 ### <a name="L66">Function description
