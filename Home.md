@@ -1,5 +1,8 @@
 Welcome to the Elastic Map wiki!
 
+Ref for figures 22 and 23!!!!
+!!!!!!!!!!!!!!!!!!!!!!!!!!
+
 ## Contents
 <b>[Introduction](#L1)<br>
 <b>[Map geometry](#L2)<br>
@@ -262,10 +265,79 @@ Examples of data points’ projection onto nearest face are presented in Figure 
 Figure 8. Examples of data points’ projection to the nearest face: top row contains graphs in the original space and bottom row contains corresponding graphs in the internal coordinates; left column presents the rectangular 2D map and right column presents the triangular 2D map.
 
 ## <a name="L4">Fraction of variance unexplained
+Fraction of Variance Unexplained (FVU) [8] is usually considered as measure of goodness of fit for specified statistical model. The less FVU means the better model. In this package FVU is unexplained variance divided by ‘zero model’ variance. This measure is closely related with coefficient of determination R<sup>2</sup> [8]. This measure usually applied to models with one dependent variable. In our case we consider multidimensional data and variance is not a scalar value. For such cases the sum of variances is widely used. Let us consider the n dimensional data space. If we consider each coordinate as random variable then for i'th coordinate we have
+
+<img height=70 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/form015.png"/>
+
+where N is number of data points. The full variance is 
+
+<img height=70 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/form016.png"/>
+
+We can see that (14) defines variance as average squared distance between data points and mean point which is considered as zero model. We generalize (14) for arbitrary model _m_ as
+
+<img height=70 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/form017.png"/>
+
+where _d<sub>j</sub><sup>m</sup>_ is the approximation of point _d<sub>j</sub>_ by the model _m_. FVU can be calculated as
+
+<img height=80 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/form018.png"/>
+
+There are several values of FVU can be considered for EM and SOM: this value is depends from the type of used projection (see “[Projection data points onto map](#L3)”). It is preferable to consider projection onto face for two dimensional maps and onto edges for one dimensional map. However, possibility to project onto face is optional and part of map geometries does not provide it. As a result we consider projection onto edges as default method for FVU calculation.
+
+Important notion: it is necessary to stress that FVU is not the function which is minimized during the map fitness for EM.
+
 ## <a name="L5">Map extrapolation
-### <a name="L51">Extension for /OneDMap
+Most mapping techniques, includes Elastic maps, have many border points (see, for example, [Figure 22](#fig22) and [Figure 23](#fig23)). This effect is result of map fitting procedures. The simplest way to resolve this problem is to add one or more map fragments outside the map. Examples of one layer extension for standard mars are presented in Figure 9.
+
+<img height=150 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/fig9.png"/>
+
+Figure 9. Extension of standard maps: black is old map, red shows added edges, and blue shows new border
+
+### <a name="L51">Extension for OneDMap
+In this map we add two edges: at the beginning and at the end. Both edges are replicas of the first and last edges, correspondingly.
+
+<img height=150 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/fig10.png"/>
+
+Figure 10. Extension of OneDMap(10) for EM(map, data, 'stretch', 0.01, 'bend', 0.1, 'potential', @LLog, 'Number_of_intervals', 5); left is original map and then each next (left to right and top to down) map have one more ribbon left and right
+
+<img width=1000 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/fig11.png"/>
+
+Figure 11. Extension of OneDMap for EM(map, data, 'stretch', 0.01, 'bend', 0.1, 'potential', @LLog, 'Number_of_intervals', 5); left is original map and then each next (left to right and top to down) map have one more ribbon left and right
+
+As we can see in the original map fraction of points at the border case is considerable but then decrease. Moreover the last extension can be considered as unnecessary.
+
 ### <a name="L52">Extension for rect2DMap
+We train map by Elastic map with following arguments: EM(map, data, 'stretch', 0.001, 'bend', 0.1, 'potential', @LLog, 'Number_of_intervals', 5). This method produce not very good map but this map is appropriate to use extension.
+
+<img width=1000 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/fig12.png"/>
+
+Figure 12. Extension of rect2DMap in 3D projection (left), in the internal coordinates with projection onto node (centre) and with projection onto edges (right)
+
+Fractions of border cases are presented in Table 1.
+
+Table 1. Fraction of border cases for example of rect2DMap
+
+| Number of extension | 0 | 1 | 2 | 3 | 4 | 5 |
+| --- | --- | --- | --- | --- | --- | --- |
+| Fraction of border cases | 0.595 | 0.460 | 0.325 | 0.200 | 0.105 | 0.025 |
+
 ### <a name="L53">Extension for tri2DMap
+We train map by Elastic map with following arguments: EM(map, data, 'stretch', 0.001, 'bend', 0.1, 'potential', @LLog, 'Number_of_intervals', 5). This method produce not very good map but this map is appropriate to use extension.
+
+<img width=1000 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/fig13.png"/>
+
+Figure 13. Extensions of tri2DMap in 3D projection (left), in the internal coordinates with projection onto node (centre) and with projection onto edges (right)
+
+Fractions of border cases are presented in Table 2.
+
+Table 2. Fraction of border cases for example of tri2DMap
+
+| Number of extension | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Fraction of border cases | 0.69 | 0.62 | 0.58 | 0.50 | 0.42 | 0.36 | 0.29 | 0.22 | 0.14 | 0.10 | 0.08 | 0.04 |
+
+It is very intrigue that for triangular map number of extension to provide the same fraction of border cases is significantly greater. This is effect of different extension rate in different directions: the first map in Figure 13 has 10 rows and 10 nodes in the bottom row but the last map has 32 rows and 21 nodes in the bottom row.
+
+
 ## <a name="L6">EM (Elastic map)
 ### <a name="L61">Elastic energy
 ### <a name="L62">Weighted version
