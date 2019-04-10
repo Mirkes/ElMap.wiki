@@ -88,8 +88,8 @@ Pair `'classes', col` defines classes of points;
 Pair `'markColour', colours` defines colours to use. User also can select different shapes for markers by `'markShape'` and size of marker for different classes by `'markSize'`.
 Pair `'lineWidth', 0` suppress drawing of map.
 
-<img height=350 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/Distribution.png"/>
-<img height=350 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/Distribution2.png"/>
+<img height=250 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/Distribution.png"/>
+<img height=250 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/Distribution2.png"/>
 
 ```matlab
 % Draw the density by density function
@@ -106,8 +106,8 @@ drawMapInt(map, d1n, 2, 'nodeMarker', 'none', 'lineWidth', 0.5,...
 These commands remove drawing of map nodes `'nodeMarker', 'none'`, specified thin lines to draw map `'lineWidth', 0.5`, specified classes and colours to depict classes `'classes', col, 'markColour', colours`. Both these commands request drawing of density `'coloring', 'density'` and usage of reduced colour map wit 7 colours `'ColorMap', parula(7)`.
 The more important drawing flat `'flatColoring', true` in the first command (left figure below) in comparison with `'flatColoring', false` in the  second command (right figure below).
 
-<img height=350 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/flatDensity.png"/>
-<img height=350 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/3DDensity.png"/>
+<img height=250 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/flatDensity.png"/>
+<img height=250 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/3DDensity.png"/>
 
 Next fragment shows how to depict arbitrary function defined in data points. Just for simplicity we used constant value 1 which is equivalent to density. First of all we form vector of ones
 
@@ -140,11 +140,11 @@ col1 = -col1;
 
 Then we use completely the same commands to depict map (with pair `'coloring', col1`). For simplicity we depict risk maps in the top row and repeat density map in the bottom row. As we can see there is one difference: in the first row dark blue means high concentration of blue points but in the bottom row it means the most empty areas.
 
-<img height=350 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/flatRisk.png"/>
-<img height=350 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/3DRisk.png"/>
+<img height=250 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/flatRisk.png"/>
+<img height=250 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/3DRisk.png"/>
 
-<img height=350 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/flatDensity.png"/>
-<img height=350 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/3DDensity.png"/>
+<img height=250 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/flatDensity.png"/>
+<img height=250 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/3DDensity.png"/>
 
 ## Densities with “continuous” colours
 In this case we have one difference only: pair `'ColorMap', parula` instead of pair `'ColorMap', parula(7)`.
@@ -152,9 +152,9 @@ You can find code in the file [InternalMapColouringTest.m](https://github.com/Mi
 
 We consider Risk maps (top row) and density maps (bottom row):
 
-<img height=350 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/flatRiskC.png"/>
-<img height=350 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/3DRiskC.png"/>
+<img height=250 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/flatRiskC.png"/>
+<img height=250 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/3DRiskC.png"/>
 
-<img height=350 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/flatDensityC.png"/>
-<img height=350 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/3DDensityC.png"/>
+<img height=250 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/flatDensityC.png"/>
+<img height=250 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/3DDensityC.png"/>
 
