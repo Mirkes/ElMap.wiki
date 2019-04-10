@@ -1,5 +1,3 @@
-Welcome to the Elastic Map wiki!
-
 Ref for figures 22 and 23!!!!
 !!!!!!!!!!!!!!!!!!!!!!!!!!
 
