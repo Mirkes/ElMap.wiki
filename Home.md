@@ -17,4 +17,4 @@ There are several files with elastic map demo. All these files are located in th
 This document contains several examples of Elastic maps usage.
 
 ## Density with small number of colours
-You can find code in the file [InternalMapColouring7Test.m](https://github.com/Mirkes/DataImputation/blob/master/tests/InternalMapColouring7Test.m) in tests folder
+You can find code in the file [InternalMapColouring7Test.m](https://github.com/Mirkes/ElMap/blob/master/tests/InternalMapColouring7Test.m) in tests folder
