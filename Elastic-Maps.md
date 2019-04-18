@@ -17,9 +17,8 @@ Ref for figures 22 and 23!!!!
 <b>[&nbsp;&nbsp;&nbsp;&nbsp;Elastic energy](#L61)<br>
 <b>[&nbsp;&nbsp;&nbsp;&nbsp;Weighted version](#L62)<br>
 <b>[&nbsp;&nbsp;&nbsp;&nbsp;&lambda; and &mu; choice](#L63)<br>
-<b>[&nbsp;&nbsp;&nbsp;&nbsp;PQSQR for data](#L64)<br>
+<b>[&nbsp;&nbsp;&nbsp;&nbsp;PQSQR for data approximation term](#L64)<br>
 <b>[&nbsp;&nbsp;&nbsp;&nbsp;Weighted PQSQ version](#L65)<br>
-<b>[&nbsp;&nbsp;&nbsp;&nbsp;Function description](#L66)<br>
 <b>[Data with gaps](#L7)<br>
 <b>[&nbsp;&nbsp;&nbsp;&nbsp;Representation of incomplete points](#L71)<br>
 <b>[&nbsp;&nbsp;&nbsp;&nbsp;Distance calculation](#L72)<br>
@@ -506,7 +505,7 @@ Since we want to have equal energy we can write
 
 <img height=46 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/form03116.png"/>
 
-### <a name="L64">PQSQR for data
+### <a name="L64">PQSQR for data approximation term
 In the elastic energy formula (17) the sum of squared distances is used for description of data approximation. Sometimes such approach is too sensitive to outliers and usage of Manhattan distance is recommended by many researchers. Unfortunately, usage of any metrics exclude Euclidean requires huge amount of computations. From the other side recently [6] was developed method allows quickly search minimum of arbitrary sub quadratic function.
 
 We have following values specified by user:
@@ -559,8 +558,10 @@ and
 As we can see these formulas are almost the same as (30) and (31) with recalculation of weights as _w<sub>k</sub>'=w<sub>k</sub>a<sub>q<sub>k</sub></sub>_, but without recalculation of normalisation term
 <img height=28 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/form0371.png"/>.
 
-### <a name="L66">Function description
 ## <a name="L7">Data with gaps
+
+There are two approaches for data with gaps: form complete matrix and then create elastic map or create elastic map for data with gaps. In this section we consider calculation of distance for data with gaps. Software to solve this problem is presented in the [Data imputation repository](https://github.com/Mirkes/DataImputation)
+
 ### <a name="L71">Representation of incomplete points
 ### <a name="L72">Distance calculation
 ### <a name="L73">Learning of map for incomplete data
