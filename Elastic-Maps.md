@@ -593,7 +593,6 @@ There are two approaches for data with gaps: form complete matrix and then creat
 
 1. <a name="R6">Gorban, A.N., Mirkes, E.M. and Zinovyev, A., 2018, July. Data analysis with arbitrary error measures approximated by piece-wise quadratic PQSQ functions. In 2018 International Joint Conference on Neural Networks (IJCNN) (pp. 1-8). IEEE. [DOI: 10.1109/ijcnn.2018.8489568 ](https://doi.org/10.1109/ijcnn.2018.8489568 )
 
-
 1. <a name="R7">Akinduko, Ayodeji A., Evgeny M. Mirkes, and Alexander N. Gorban. "SOM: Stochastic initialization versus principal components." Information Sciences(2015), [DOI: 10.1016/j.ins.2015.10.013](http://dx.doi.org/10.1016/j.ins.2015.10.013)
 
 1. <a name="R8">Dobson, Annette J., and Adrian Barnett. An introduction to generalized linear models. CRC press, 2008. 
