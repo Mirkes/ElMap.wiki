@@ -565,7 +565,7 @@ Examples of map colouring are presented in [Demo](./Home) and [Demo.docx](https:
 ### <a name="L71">Grid of colouring
 We use faces presented by map for colouring. For smoothness we split each face (triangle) to four sub faces by dividing of each side into two equal fragments (see Figure 15). Values of function are calculated in vertex of each triangle and then linearly interpolated inside triangle.
 
-<img height=28 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/fig15.png"/>
+<img height=80 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/fig15.png"/>
 
 Figure 15. Grid detailing
 
@@ -581,17 +581,18 @@ For function defined in data points we use special procedure to estimate value o
 
 One of the properties of high dimension is almost Gaussian form of any distributions [???]. As a result density distribution, estimated by the first way usually looks like Gaussian. Example of density of breast cancer estimated by the first approach is presented in Figure 16 left. It is necessary also note that for such map it is necessary to drastically change value smoothness parameter: in the presented example this value is 30 instead of default value 0.15, used for projected density depicted in Figure 16 right.
 
-<img height=350 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/fig16.png"/>
+<img height=340 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/fig16.png"/>
 <img height=350 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/flatDensity.png"/>
 
 Figure 16. Density map colouring for density estimated in space (left) and in projection (right)
 
 There are many types of kernel functions for such usage [[9](#R9)]. For map colouring we decided to use Gaussian kernel in form
-<img height=71 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/form38.png"/>
+
+<img height=71 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/form038.png"/>
 
 where _a_ is smoothness parameter, _n_ is node to estimate and _s<sup>2</sup>_ is mean of individual attribute variances:
 
-<img height=72 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/form39"/>
+<img height=72 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/form039.png"/>
 
 where _X<sub>i</sub>_ is _i_ attribute. For projected version of colouring we have two attributes only.
 Since we are interested in the relative values of density value of multiplier _&alpha;_ does not matter. 
