@@ -19,14 +19,10 @@ Ref for figures 22 and 23!!!!
 <b>[&nbsp;&nbsp;&nbsp;&nbsp;&lambda; and &mu; choice](#L63)<br>
 <b>[&nbsp;&nbsp;&nbsp;&nbsp;PQSQR for data approximation term](#L64)<br>
 <b>[&nbsp;&nbsp;&nbsp;&nbsp;Weighted PQSQ version](#L65)<br>
-<b>[Data with gaps](#L7)<br>
-<b>[&nbsp;&nbsp;&nbsp;&nbsp;Representation of incomplete points](#L71)<br>
-<b>[&nbsp;&nbsp;&nbsp;&nbsp;Distance calculation](#L72)<br>
-<b>[&nbsp;&nbsp;&nbsp;&nbsp;Learning of map for incomplete data](#L73)<br>
-<b>[&nbsp;&nbsp;&nbsp;&nbsp;Projection of incomplete points into nodes](#L74)<br>
-<b>[&nbsp;&nbsp;&nbsp;&nbsp;Projection of incomplete points on edges](#L75)<br>
-<b>[&nbsp;&nbsp;&nbsp;&nbsp;kNN data repair](#L76)<br>
-<b>[&nbsp;&nbsp;&nbsp;&nbsp;SVD with gaps](#L77)<br>
+<b>[Maps colouring](#L7)<br>
+<b>[&nbsp;&nbsp;&nbsp;&nbsp;Grid of colouring](#L71)<br>
+<b>[&nbsp;&nbsp;&nbsp;&nbsp;Function defined in nodes and in arbitrary points](#L72)<br>
+<b>[&nbsp;&nbsp;&nbsp;&nbsp;Function defined in data points](#L73)<br>
 <b>[Tests](#L8)<br>
 <b>[&nbsp;&nbsp;&nbsp;&nbsp;Two arcs](#L8)<br>
 <b>[&nbsp;&nbsp;&nbsp;&nbsp;Two arcs with x and y shift](#L82)<br>
@@ -558,17 +554,23 @@ and
 As we can see these formulas are almost the same as (30) and (31) with recalculation of weights as _w<sub>k</sub>'=w<sub>k</sub>a<sub>q<sub>k</sub></sub>_, but without recalculation of normalisation term
 <img height=28 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/form0371.png"/>.
 
-## <a name="L7">Data with gaps
+## <a name="L7">Maps colouring
+2D maps both in the internal coordinates and in the three dimensional space can be coloured according with one of selected function. Flat map (map in the internal coordinates) can also be flat (analogue of contour surface representation) or 3D where the height represents value of function.
 
-There are two approaches for data with gaps: form complete matrix and then create elastic map or create elastic map for data with gaps. In this section we consider calculation of distance for data with gaps. Software to solve this problem is presented in the [Data imputation repository](https://github.com/Mirkes/DataImputation)
+Examples of map colouring are presented in [Demo](./Home)/[Demo.docx](https://github.com/Mirkes/ElMap/blob/master/doc/Demo.docx)
+Demo.docx and https://github.com/Mirkes/ElMap/wiki. This section contains only description of used methods. There are three types of colouring in ElMap:
+1.	Function defined in nodes only (values of function in nodes known only).
+2.	Function defined in any points (we have expression to calculate function).
+3.	Function defined in data points only
 
-### <a name="L71">Representation of incomplete points
-### <a name="L72">Distance calculation
-### <a name="L73">Learning of map for incomplete data
-### <a name="L74">Projection of incomplete points into nodes
-### <a name="L75">Projection of incomplete points on edges
-### <a name="L76">kNN data repair
-### <a name="L77">SVD with gaps
+
+
+
+
+
+### <a name="L71">Grid of colouring
+### <a name="L72">Function defined in nodes and in arbitrary points
+### <a name="L73">Function defined in data points
 ## <a name="L8">Tests
 ### <a name="L81">Two arcs
 ### <a name="L82">Two arcs with x and y shift
