@@ -618,7 +618,7 @@ EM(map, data, 'stretch', 0.01, 'bend', 0.1, 'potential', @L1, 'Number_of_interva
 <img height=300 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/fig191.png"/>
 <img height=300 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/fig192.png"/>
 
-Figure 19. EM(map, data, 'stretch', 0.01, 'bend', 0.1, 'potential', @LLog, 'Number_of_intervals', 5); left
+Figure 19. EM(map, data, 'stretch', 0.01, 'bend', 0.1, 'potential', @LLog, 'Number_of_intervals', 5); left<br>
 EM(map, data, 'stretch', 0.01, 'bend', 0.1, 'potential', @L2, 'Number_of_intervals', 2, 'intshrinkage', 0.7); right
 
 We can see that LLog or L1 norm have approximately the same robustness property as L2 with trimming.
@@ -634,13 +634,13 @@ Figure 20. Original and EM(map, data, 'stretch', 0.01, 'bend', 0.1 );
 <img height=300 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/fig211.png"/>
 <img height=300 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/fig212.png"/>
 
-Figure 21. EM(map, data, 'stretch', 0.01, 'bend', 0.1, 'potential', @L2, 'Number_of_intervals', 2); left
+Figure 21. EM(map, data, 'stretch', 0.01, 'bend', 0.1, 'potential', @L2, 'Number_of_intervals', 2); left<br>
 EM(map, data, 'stretch', 0.01, 'bend', 0.1, 'potential', @L1, 'Number_of_intervals', 5); right
 
 <img height=300 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/fig221.png"/>
 <img height=300 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/fig222.png"/>
 
-Figure 22. EM(map, data, 'stretch', 0.01, 'bend', 0.1, 'potential', @LLog, 'Number_of_intervals', 5); left
+Figure 22. EM(map, data, 'stretch', 0.01, 'bend', 0.1, 'potential', @LLog, 'Number_of_intervals', 5); left<br>
 EM(map, data, 'stretch', 0.01, 'bend', 0.1, 'potential', @L2, 'Number_of_intervals', 2, 'intshrinkage', 0.5);
 
 We can see that LLog or L1 norm have approximately the same robustness property as L2 with trimming. We can also estimate uniformity of nodes loading.
@@ -653,11 +653,11 @@ We can see that LLog or L1 norm have approximately the same robustness property 
 
 <img height=300 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/fig235.png"/>
 
-Figure 23. Left to right< top – down:
-EM(map, data, 'stretch', 0.01, 'bend', 0.1 );
-EM(map, data, 'stretch', 0.01, 'bend', 0.1, 'potential', @L2, 'Number_of_intervals', 2);
-EM(map, data, 'stretch', 0.01, 'bend', 0.1, 'potential', @L1, 'Number_of_intervals', 5);
-EM(map, data, 'stretch', 0.01, 'bend', 0.1, 'potential', @LLog, 'Number_of_intervals', 5);
+Figure 23. Left to right< top – down:<br>
+EM(map, data, 'stretch', 0.01, 'bend', 0.1 );<br>
+EM(map, data, 'stretch', 0.01, 'bend', 0.1, 'potential', @L2, 'Number_of_intervals', 2);<br>
+EM(map, data, 'stretch', 0.01, 'bend', 0.1, 'potential', @L1, 'Number_of_intervals', 5);<br>
+EM(map, data, 'stretch', 0.01, 'bend', 0.1, 'potential', @LLog, 'Number_of_intervals', 5);<br>
 EM(map, data, 'stretch', 0.01, 'bend', 0.1, 'potential', @L2, 'Number_of_intervals', 2, 'intshrinkage', 0.5);
 
 We can see that all _L<sub>2</sub>_ based graphs have approximately uniform distribution of number of points per node (approximately the same size of all nodes). _L<sub>1</sub>_ and _L<sub>log</sub>_ based maps are considerably less uniform. This effect can be compensated by decreasing of stretch modulo (see Figure 24).
@@ -665,7 +665,7 @@ We can see that all _L<sub>2</sub>_ based graphs have approximately uniform dist
 <img height=300 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/fig241.png"/>
 <img height=300 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/fig242.png"/>
 
-Figure 24. EM(map, data, 'stretch', 0.01, 'bend', 0.1, 'potential', @L1, 'Number_of_intervals', 5); left
+Figure 24. EM(map, data, 'stretch', 0.01, 'bend', 0.1, 'potential', @L1, 'Number_of_intervals', 5); left<br>
 EM(map, data, 'stretch', 0.001, 'bend', 0.1, 'potential', @L1, 'Number_of_intervals', 5); right
 
 <img height=300 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/fig25.png"/>
@@ -674,8 +674,50 @@ Figure 25. EM(map, data, 'stretch', 0.001, 'bend', 0.1, 'potential', @L1, 'Numbe
 
 ### <a name="L83">Fragment of sphere
 
+<img height=300 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/fig261.png"/>
+<img height=300 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/fig262.png"/>
+
+Figure 26. Original and EM(map, data, 'stretch', 0.001, 'bend', 0.01);
+
 ### <a name="L84">Two fragments of sphere
+Data set contains two fragments of sphere with shift 5 in z direction. The shifted sphere contains 100 points (green) and the bottom fragment of sphere contains 400 points.
+
+<img height=300 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/fig271.png"/>
+<img height=300 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/fig272.png"/>
+
+Figure 27. original and EM(map, data, 'stretch', 0.01, 'bend', 0.1);
+
+<img height=300 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/fig281.png"/>
+<img height=300 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/fig282.png"/>
+
+Figure 28. EM(map, data, 'stretch', 0.01, 'bend', 0.1, 'potential', @L2, 'Number_of_intervals', 2); left<br>
+EM(map, data, 'stretch', 0.001, 'bend', 0.1, 'potential', @L1, 'Number_of_intervals', 5); right
+
+<img height=300 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/fig291.png"/>
+<img height=300 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/fig292.png"/>
+
+Figure 29. EM(map, data, 'stretch', 0.0001, 'bend', 0.1, 'potential', @LLog, 'Number_of_intervals', 5);left<br>
+EM(map, data, 'stretch', 0.01, 'bend', 0.1, 'potential', @L2, 'Number_of_intervals', 2, 'intshrinkage', 0.5);
+
+We can see that for this data robustness of _L<sub>1</sub>_ and _L<sub>log</sub>_ based maps are considerably worse. Moreover to avoid of almost collapse of maps we decrease stretch modulo 10 times for _L<sub>1</sub>_ based map and 100 times for _L<sub>log</sub>_ based map. Both _L<sub>1</sub>_ and _L<sub>log</sub>_ based maps are far from desirable shape. This mean that for such data the _L<sub>2</sub>_ based map with trimming is preferable.
+
 ## <a name="L9">Appendix A. Formulas derivation
+For formula (12):
+
+<img height=247 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/formder12.png"/>
+
+Formula (22):
+
+<img height=248 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/formder22.png"/>
+
+Formula (23):
+
+<img height=329 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/formder23.png"/>
+
+Formula (24):
+
+<img height=718 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/formder24.png"/>
+
 ## <a name="L10">Appendix B. Examples of map descriptions
 ### <a name="L101">OneDMap
 ### <a name="L102">rect2DMap
