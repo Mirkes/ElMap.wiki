@@ -1,4 +1,4 @@
-# Test of bladder cancer
+# Test of bladder cancer database
 
 ## Dataset
 [Dataset](http://www.ihes.fr/~zinovyev/princmanif2006/) “Three types of bladder cancer” contains 40 instances with 3,036 attributes.
@@ -130,3 +130,48 @@ e<img height=150 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/bl
 _Figure 4. Fitting of ElMap without restart for with (left to right) 3D image, projection onto nodes, onto edges and onto faces, data attraction defined as 'potential', @L1, 'Number_of_intervals', 5; a – without training; b – 'stretch', 0.01, 'bend', 1; c – 'stretch', 0, 'bend', 1; d – 'stretch', 0, 'bend', 0.5; e – 'stretch', 0, 'bend', 0.1_
 
 The next experiment uses the same series of modules but with PQSQ L2 data attraction with trimming. This map is called map4.
+
+a<img height=150 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/blc0511.png"/>
+<img height=150 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/blc0512.png"/>
+<img height=150 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/blc0513.png"/>
+<img height=150 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/blc0514.png"/>
+<br>
+b<img height=150 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/blc0521.png"/>
+<img height=150 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/blc0522.png"/>
+<img height=150 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/blc0523.png"/>
+<img height=150 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/blc0524.png"/>
+<br>
+c<img height=150 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/blc0531.png"/>
+<img height=150 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/blc0532.png"/>
+<img height=150 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/blc0533.png"/>
+<img height=150 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/blc0534.png"/>
+<br>
+d<img height=150 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/blc0541.png"/>
+<img height=150 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/blc0542.png"/>
+<img height=150 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/blc0543.png"/>
+<img height=150 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/blc0544.png"/>
+<br>
+e<img height=150 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/blc0551.png"/>
+<img height=150 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/blc0552.png"/>
+<img height=150 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/blc0553.png"/>
+<img height=150 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/blc0554.png"/>
+
+_Figure 5. Fitting of ElMap without restart for with (left to right) 3D image, projection onto nodes, onto edges and onto faces, data attraction defined as 'potential', @L2, 'Number_of_intervals', 2, 'intshrinkage', 0.75; a – without training; b – 'stretch', 0.01, 'bend', 1; c – 'stretch', 0, 'bend', 1; d – 'stretch', 0, 'bend', 0.5; e – 'stretch', 0, 'bend', 0.1_
+
+## Comparison of four maps
+The finale state of four formed maps are presented in table below. All four maps show three groups of points and one outlier in magenta. Maps 1, 2 and 4 show the two groups of points in blue. Maps 1, 2 and 3 shows two groups in green.
+Maps 2, 3 and 4 completely separate blue and green (there is no node with two points of different types which are associated with this node).
+
+
+Table: Comparison of four maps
+| Map | 3D | Projection onto nodes
+| --- | --- | --- |
+| Map 1 | <img height=150 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/blc0263.png"/>
+ | <img height=150 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/blc0264.png"/> |
+| Map 2 | <img height=150 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/blc0353.png"/>
+ | <img height=150 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/blc0354.png"/> |
+| Map 3 | <img height=150 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/blc0453.png"/>
+ | <img height=150 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/blc0454.png"/> |
+| Map 4 | <img height=150 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/blc0553.png"/>
+ | <img height=150 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/blc0554.png"/> |
+
