@@ -1,4 +1,4 @@
-# Test of bladder cancer database
+# Test on bladder cancer database
 
 ## Dataset
 [Dataset](http://www.ihes.fr/~zinovyev/princmanif2006/) “Three types of bladder cancer” contains 40 instances with 3,036 attributes.
