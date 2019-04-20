@@ -716,7 +716,59 @@ Formula (24):
 <img height=718 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/formder24.png"/>
 
 ## <a name="L10">Appendix B. Examples of map descriptions
+This appendix contains examples of complete descriptions of small maps as example for simple understanding.
+
 ### <a name="L101">OneDMap
+
+Let us consider OneDMap with four nodes. 
+Map creation:
+
+oneMap = OneDMap(4);
+
+Initialization:
+
+init(oneMap, data, 'pci');
+
+or
+
+oneMap.init(data, 'pci');
+
+where data is matrix of data points. Figure of map in the internal coordinates is presented in Figure 30.
+
+<img height=100 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/fig30.png"/>
+
+Figure 30. Example of the one dimensional map with four nodes: nodes’ numbers are located above the node, edges’ numbers (blue) are located below edge, ribs are depicted by red lines and its numbers (green) are located below rib.
+
+Internal coordinates of nodes are presented in table below
+
+Table: Internal coordinates of oneMap
+
+| Node number | 1 | 2 | 3 | 4 |
+| --- | --- | --- | --- | --- |
+| X coordinate | 1 | 2 | 3 | 4 |
+
+List of edges and list of ribs are presented in tables below:
+
+Table: List of edges of oneMap
+
+| Edge # | Node 1 | Node 2 |
+| --- | --- | --- |
+| 1 | 1 | 2 |
+| 2 | 2 | 3 |
+| 3 | 3 | 4 |
+
+Table: List of ribs of oneMap
+
+| Rib # | Node 1 | Node 2 | Node 3 |
+| --- | --- | --- | --- |
+| 1 | 1 | 2 | 3 |
+| 2 | 2 | 3 | 4 |
+
+Matrices B and C for EM (25) are presented below
+
+<img height=96 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/formBCone.png"/>
+
+
 ### <a name="L102">rect2DMap
 ### <a name="L103">tri2DMap
 ## <a name="L11">References
