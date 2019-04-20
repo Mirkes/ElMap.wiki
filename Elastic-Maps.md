@@ -1,6 +1,3 @@
-Ref for figures 22 and 23!!!!
-!!!!!!!!!!!!!!!!!!!!!!!!!!
-
 ## Contents
 <b>[Introduction](#L1)<br>
 <b>[Map geometry](#L2)<br>
@@ -279,7 +276,7 @@ There are several values of FVU can be considered for EM and SOM: this value is 
 Important notion: it is necessary to stress that FVU is not the function which is minimized during the map fitness for EM.
 
 ## <a name="L5">Map extrapolation
-Most mapping techniques, includes Elastic maps, have many border points (see, for example, [Figure 22](#fig22) and [Figure 23](#fig23)). This effect is result of map fitting procedures. The simplest way to resolve this problem is to add one or more map fragments outside the map. Examples of one layer extension for standard mars are presented in Figure 9.
+Most mapping techniques, includes Elastic maps, have many border points (see, for example, [Figure 24](#fig24) and [Figure 25](#fig25)). This effect is result of map fitting procedures. The simplest way to resolve this problem is to add one or more map fragments outside the map. Examples of one layer extension for standard mars are presented in Figure 9.
 
 <img height=150 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/fig9.png"/>
 
@@ -662,13 +659,13 @@ EM(map, data, 'stretch', 0.01, 'bend', 0.1, 'potential', @L2, 'Number_of_interva
 
 We can see that all _L<sub>2</sub>_ based graphs have approximately uniform distribution of number of points per node (approximately the same size of all nodes). _L<sub>1</sub>_ and _L<sub>log</sub>_ based maps are considerably less uniform. This effect can be compensated by decreasing of stretch modulo (see Figure 24).
 
-<img height=300 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/fig241.png"/>
+<a name="fig24"><img height=300 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/fig241.png"/>
 <img height=300 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/fig242.png"/>
 
 Figure 24. EM(map, data, 'stretch', 0.01, 'bend', 0.1, 'potential', @L1, 'Number_of_intervals', 5); left<br>
 EM(map, data, 'stretch', 0.001, 'bend', 0.1, 'potential', @L1, 'Number_of_intervals', 5); right
 
-<img height=300 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/fig25.png"/>
+<a name="fig25"><img height=300 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/fig25.png"/>
 
 Figure 25. EM(map, data, 'stretch', 0.001, 'bend', 0.1, 'potential', @L1, 'Number_of_intervals', 5);
 
