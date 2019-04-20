@@ -723,15 +723,15 @@ This appendix contains examples of complete descriptions of small maps as exampl
 Let us consider OneDMap with four nodes. 
 Map creation:
 
-oneMap = OneDMap(4);
+**oneMap = OneDMap(4);**
 
 Initialization:
 
-init(oneMap, data, 'pci');
+**init(oneMap, data, 'pci');**
 
 or
 
-oneMap.init(data, 'pci');
+**oneMap.init(data, 'pci');**
 
 where data is matrix of data points. Figure of map in the internal coordinates is presented in Figure 30.
 
@@ -768,9 +768,148 @@ Matrices B and C for EM (25) are presented below
 
 <img height=96 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/formBCone.png"/>
 
-
 ### <a name="L102">rect2DMap
+
+Let us consider rect2DMap with four nodes in each row and column. 
+Map creation:
+
+**rectMap = rect2DMap (4,4);**
+
+Initialization:
+
+**init(rectMap, data, 'pci');**
+
+or
+
+**rectMap.init(data, 'pci');**
+
+where data is matrix of data points. Figure of map in the internal coordinates is presented in Figure 31. Numbers of ribs and faces are not presented in Figure 31. Dotted lines depict the faces borders.
+
+<img height=200 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/fig31.png"/>
+
+Figure 31. Example of the rectangular 2D map: nodes’ numbers are located left above the nodes; edges’ numbers (blue) are located below horizontal edge and at right side of vertical edges.
+
+Internal coordinates of nodes and lists of edges, ribs and faces are presented in tables below.
+
+Table: Internal coordinates of rectMap
+
+| Node number | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| X coordinate | 1 | 1 | 1 | 1 | 2 | 2 | 2 | 2 | 3 | 3 | 3 | 3 | 4 | 4 | 4 | 4 |
+| Y coordinate | 1 | 2 | 3 | 4 | 1 | 2 | 3 | 4 | 1 | 2 | 3 | 4 | 1 | 2 | 3 | 4 |
+
+Table: List of edges of rectMap
+
+| Edge # | Node 1 | Node 2 |  | Edge # | Node 1 | Node 2 |  | Edge # | Node 1 | Node 2 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | 1 | 2 |  | 9 | 11 | 12 |  | 17 | 5 | 9 |
+| 2 | 2 | 3 |  | 10 | 13 | 14 |  | 18 | 6 | 10 |
+| 3 | 3 | 4 |  | 11 | 14 | 15 |  | 19 | 7 | 11 |
+| 4 | 5 | 6 |  | 12 | 15 | 16 |  | 20 | 8 | 12 |
+| 5 | 6 | 7 |  | 13 | 1 | 5 |  | 21 | 9 | 13 |
+| 6 | 7 | 8 |  | 14 | 2 | 6 |  | 22 | 10 | 14 |
+| 7 | 9 | 10 |  | 15 | 3 | 7 |  | 23 | 11 | 15 |
+| 8 | 10 | 11 |  | 16 | 4 | 8 |  | 24 | 12 | 16 |
+
+Table: List of ribs of rectMap
+
+| Rib # | Node 1 | Node 2 | Node 3 |  | Rib # | Node 1 | Node 2 | Node 3 |  | Rib # | Node 1 | Node 2 | Node 3 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |--- | --- | --- |
+| 1 | 1 | 2 | 3 |  | 7 | 13 | 14 | 15 |  | 12 | 4 | 8 | 12 |
+| 2 | 2 | 3 | 4 |  | 8 | 14 | 15 | 16 |  | 13 | 5 | 9 | 13 |
+| 3 | 5 | 6 | 7 |  | 9 | 1 | 5 | 9 |  | 14 | 6 | 10 | 14 |
+| 4 | 6 | 7 | 8 |  | 10 | 2 | 6 | 10 |  | 15 | 7 | 11 | 15 |
+| 5 | 9 | 10 | 11 |  | 11 | 3 | 7 | 11 |  | 16 | 8 | 12 | 16 |
+| 6 | 10 | 11 | 12 |  |  |  |  |  |  |  |  |  |  |
+
+Table: List of faces of rectMap
+
+| Rib # | Node 1 | Node 2 | Node 3 |  | Rib # | Node 1 | Node 2 | Node 3 |  | Rib # | Node 1 | Node 2 | Node 3 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |--- | --- | --- |
+| 1 | 1 | 2 | 5 |  | 7 | 9 | 10 | 13 |  | 13 | 9 | 6 | 10 |
+| 2 | 2 | 3 | 6 |  | 8 | 10 | 11 | 14 |  | 14 | 10 | 7 | 11 |
+| 3 | 3 | 4 | 7 |  | 9 | 11 | 12 | 15 |  | 15 | 11 | 8 | 12 |
+| 4 | 5 | 6 | 9 |  | 10 | 5 | 2 | 6 |  | 16 | 13 | 10 | 14 |
+| 5 | 6 | 7 | 10 |  | 11 | 6 | 3 | 7 |  | 17 | 14 | 11 | 15 |
+| 6 | 7 | 8 | 11 |  | 12 | 7 | 4 | 8 |  | 18 | 15 | 12 | 16 |
+
+Matrices B and C for EM (25) are presented below
+
+<img height=387 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/formBCrect.png"/>
+<br><br>
+<img height=387 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/formBCrect1.png"/>
+
 ### <a name="L103">tri2DMap
+
+Let us consider tri2DMap with four rows four nodes in each odd row and three nodes in each even row. 
+Map creation:
+
+**triMap = tri2DMap (4,4);**
+
+Initialization:
+
+**init(triMap, data, ‘pci’);**
+
+or
+
+**triMap.init(data, ‘pci’);**
+
+where data is matrix of data points. Figure of map in the internal coordinates is presented in Figure 32. Numbers of ribs are not presented in Figure 32. Internal coordinates of nodes and lists of edges, ribs and faces are presented in tables below.
+
+<img height=200 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/fig32.png"/>
+
+Figure 32. Example of the triangular 2D map: nodes’ numbers are located above the nodes; edges’ numbers (blue) are located near edges and faces’ numbers (green) are located in the centres of triangles.
+
+
+Table: Internal coordinates of triMap
+
+| Node number | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| X coordinate | 1.00 | 2.00 | 3.00 | 4.00 | 1.50 | 2.50 | 3.50 | 1.00 | 2.00 | 3.00 | 4.00 | 1.50 | 2.50 | 3.50 |
+| Y coordinate | 0.00 | 0.00 | 0.00 | 0.00 | 0.87 | 0.87 | 0.87 | 1.73 | 1.73 | 1.73 | 1.73 | 2.60 | 2.60 | 2.60 |
+
+Table: List of edges of triMap
+
+| Edge # | Node 1 | Node 2 |  | Edge # | Node 1 | Node 2 |  | Edge # | Node 1 | Node 2 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | 1 | 2 |  | 11 | 1 | 5 |  | 20 | 2 | 5 |
+| 2 | 2 | 3 |  | 12 | 2 | 6 |  | 21 | 3 | 6 |
+| 3 | 3 | 4 |  | 13 | 3 | 7 |  | 22 | 4 | 7 |
+| 4 | 8 | 9 |  | 14 | 8 | 12 |  | 23 | 9 | 12 |
+| 5 | 9 | 10 |  | 15 | 9 | 13 |  | 24 | 10 | 13 |
+| 6 | 10 | 11 |  | 16 | 10 | 14 |  | 25 | 11 | 14 |
+| 7 | 5 | 6 |  | 17 | 5 | 9 |  | 26 | 5 | 8 |
+| 8 | 6 | 7 |  | 18 | 6 | 10 |  | 27 | 6 | 9 |
+| 9 | 12 | 13 |  | 19 | 7 | 11 |  | 28 | 7 | 10 |
+| 10 | 13 | 14 |  |  |  |  |  |  |  |  |
+
+Table: List of ribs of triMap
+
+| Rib # | Node 1 | Node 2 | Node 3 |  | Rib # | Node 1 | Node 2 | Node 3 |  | Rib # | Node 1 | Node 2 | Node 3 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |--- | --- | --- |
+| 1 | 1 | 2 | 3 |  | 7 | 1 | 5 | 9 |  | 12 | 2 | 5 | 8 |
+| 2 | 2 | 3 | 4 |  | 8 | 2 | 6 | 10 |  | 13 | 3 | 6 | 9 |
+| 3 | 8 | 9 | 10 |  | 9 | 3 | 7 | 11 |  | 14 | 4 | 7 | 10 |
+| 4 | 9 | 10 | 11 |  | 10 | 5 | 9 | 13 |  | 15 | 6 | 9 | 12 |
+| 5 | 5 | 6 | 7 |  | 11 | 6 | 10 | 14 |  | 16 | 7 | 10 | 13 |
+| 6 | 12 | 13 | 14 |  |  |  |  |  |  |  |  |  |  |
+
+Table: List of faces of triMap
+
+| Rib # | Node 1 | Node 2 | Node 3 |  | Rib # | Node 1 | Node 2 | Node 3 |  | Rib # | Node 1 | Node 2 | Node 3 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |--- | --- | --- |
+| 1 | 1 | 2 | 5 |  | 6 | 10 | 11 | 14 |  | 11 | 9 | 13 | 12 |
+| 2 | 2 | 3 | 6 |  | 7 | 5 | 6 | 9 |  | 12 | 10 | 14 | 13 |
+| 3 | 3 | 4 | 7 |  | 8 | 6 | 7 | 10 |  | 13 | 5 | 9 | 8 |
+| 4 | 8 | 9 | 12 |  | 9 | 2 | 6 | 5 |  | 14 | 6 | 10 | 9 |
+| 5 | 9 | 10 | 13 |  | 10 | 3 | 7 | 6 |  | 15 | 7 | 11 | 10 |
+
+Matrices B and C for EM (25) are presented below
+
+<img height=335 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/formBCtri.png"/>
+<br><br>
+<img height=335 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/formBCtri1.png"/>
+
 ## <a name="L11">References
 
 1. <a name="R1">Gorban, A.N., Zinovyev, A.Y. and Wunsch, D.C., 2003, July. Application of the method of elastic maps in analysis of genetic texts. In Proceedings of the International Joint Conference on Neural Networks, 2003. (Vol. 3, pp. 1826-1831). IEEE. [DOI: 10.1109/ijcnn.2003.1223685 ](https://doi.org/10.1109/ijcnn.2003.1223685 )
