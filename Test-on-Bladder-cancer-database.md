@@ -164,14 +164,11 @@ Maps 2, 3 and 4 completely separate blue and green (there is no node with two po
 
 
 Table: Comparison of four maps
+
 | Map | 3D | Projection onto nodes
 | --- | --- | --- |
-| Map 1 | <img height=150 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/blc0263.png"/>
- | <img height=150 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/blc0264.png"/> |
-| Map 2 | <img height=150 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/blc0353.png"/>
- | <img height=150 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/blc0354.png"/> |
-| Map 3 | <img height=150 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/blc0453.png"/>
- | <img height=150 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/blc0454.png"/> |
-| Map 4 | <img height=150 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/blc0553.png"/>
- | <img height=150 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/blc0554.png"/> |
+| Map 1 | <img height=150 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/blc0261.png"/> | <img height=150 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/blc0262.png"/> |
+| Map 2 | <img height=150 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/blc0351.png"/> | <img height=150 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/blc0352.png"/> |
+| Map 3 | <img height=150 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/blc0451.png"/> | <img height=150 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/blc0452.png"/> |
+| Map 4 | <img height=150 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/blc0551.png"/> | <img height=150 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/blc0552.png"/> |
 
