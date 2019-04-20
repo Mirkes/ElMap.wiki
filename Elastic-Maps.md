@@ -59,7 +59,7 @@ and triangular (Figure 1c).
 
 <img height=250 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/fig1c.png"/>
 
-Figure 1. Standard map geometry: a) 1D map, b) rectangular 2D map and c) triangular 2D map. Brown segments corresponds to example of ribs.
+_Figure 1. Standard map geometry: a) 1D map, b) rectangular 2D map and c) triangular 2D map. Brown segments corresponds to example of ribs._
 
 Package also contains possibility to add user implemented map with arbitrary structure. Detailed description of three standard maps are presented in [Appendix B. Examples of map descriptions](#L10) 
 
@@ -142,7 +142,7 @@ It is the simplest type of projection. Method calculates distances from each dat
 
 <img height=550 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/fig2.png"/>
 
-Figure 2. Examples of data points projection to the nearest node: top row contains graphs in the original space and bottom row contains corresponding graphs in the internal coordinates; left column presents the one dimensional map, central column presents rectangular 2D map and right column presents the triangular 2D map.
+_Figure 2. Examples of data points projection to the nearest node: top row contains graphs in the original space and bottom row contains corresponding graphs in the internal coordinates; left column presents the one dimensional map, central column presents rectangular 2D map and right column presents the triangular 2D map._
 
 ### <a name="L32">Projection of data onto nearest edge
 It is important to stress that globally nearest edge sometimes does not contain nearest node (see Figure 3). It is rare case. We consider the projection of point to globally nearest edge. Let us consider data point d and edge defined by two nodes _x<sub>0</sub>,x<sub>1</sub>_. Mapped coordinates of these nodes we denote _y<sub>0</sub>,y<sub>1</sub>_. See Figure 4 for calculation illustration. Projection to line which contain the edge (_y<sub>0</sub>,y<sub>1</sub>_) can be written as convex combination of the nodes which define this edge:
@@ -151,11 +151,11 @@ It is important to stress that globally nearest edge sometimes does not contain 
 
 <img height=100 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/fig3.png"/>
 
-Figure 3
+_Figure 3_
 
 <img height=100 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/fig4.png"/>
 
-Figure 4
+_Figure 4_
 
 Interior of the edge is defined by inequality 0&le;_a_&le;1. Let us find projection of arbitrary point _d_:
 
@@ -186,14 +186,14 @@ Examples of projection of data points into nearest edge are presented in figure 
 
 <img height=550 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/fig5.png"/>
 
-Figure 5. Examples of data point projection to the nearest node: top row contains graphs in the original space and bottom row contains corresponding graphs in the internal coordinates; left column presents the one dimensional map, central column presents rectangular 2D map and right column presents the triangular 2D map.
+_Figure 5. Examples of data point projection to the nearest node: top row contains graphs in the original space and bottom row contains corresponding graphs in the internal coordinates; left column presents the one dimensional map, central column presents rectangular 2D map and right column presents the triangular 2D map._
 
 ### <a name="L33">Projection of data onto nearest face
 Projection onto nearest face is not defined for all map geometries. To use this option used map geometry must implement method getFaces. Two of three standard map geometries are implemented it. For tri2DMap each triangle is a face. For rect2DMap faces are presented in the Figure 6.
 
 | <img height=150 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/fig6.png"/> | <img height=150 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/fig7.png"/> |
 | --- | --- |
-| Figure 6. Faces for the rectangular 2D map. | Figure 7. Baricentric coordinates in triangle. |
+|_ Figure 6. Faces for the rectangular 2D map._ | _Figure 7. Baricentric coordinates in triangle._ |
 
 Let us implement barycentric coordinates (see Figure 7). We need to find the point _d'_ in the triangle _y<sub>0</sub>,y<sub>1</sub>,y<sub>2</sub>_ which is nearest to the point d. Barycentric coordinates of point _d'_ are (a<sub>0</sub>,a<sub>1</sub>,a<sub>2</sub> ):
 
@@ -252,7 +252,7 @@ Examples of data points’ projection onto nearest face are presented in Figure 
 
 <img height=550 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/fig8.png"/>
 
-Figure 8. Examples of data points’ projection to the nearest face: top row contains graphs in the original space and bottom row contains corresponding graphs in the internal coordinates; left column presents the rectangular 2D map and right column presents the triangular 2D map.
+_Figure 8. Examples of data points’ projection to the nearest face: top row contains graphs in the original space and bottom row contains corresponding graphs in the internal coordinates; left column presents the rectangular 2D map and right column presents the triangular 2D map._
 
 ## <a name="L4">Fraction of variance unexplained
 Fraction of Variance Unexplained (FVU) [8] is usually considered as measure of goodness of fit for specified statistical model. The less FVU means the better model. In this package FVU is unexplained variance divided by ‘zero model’ variance. This measure is closely related with coefficient of determination R<sup>2</sup> [8]. This measure usually applied to models with one dependent variable. In our case we consider multidimensional data and variance is not a scalar value. For such cases the sum of variances is widely used. Let us consider the n dimensional data space. If we consider each coordinate as random variable then for i'th coordinate we have
@@ -280,18 +280,18 @@ Most mapping techniques, includes Elastic maps, have many border points (see, fo
 
 <img height=150 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/fig9.png"/>
 
-Figure 9. Extension of standard maps: black is old map, red shows added edges, and blue shows new border
+_Figure 9. Extension of standard maps: black is old map, red shows added edges, and blue shows new border_
 
 ### <a name="L51">Extension for OneDMap
 In this map we add two edges: at the beginning and at the end. Both edges are replicas of the first and last edges, correspondingly.
 
 <img height=150 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/fig10.png"/>
 
-Figure 10. Extension of OneDMap(10) for EM(map, data, 'stretch', 0.01, 'bend', 0.1, 'potential', @LLog, 'Number_of_intervals', 5); left is original map and then each next (left to right and top to down) map have one more ribbon left and right
+_Figure 10. Extension of OneDMap(10) for EM(map, data, 'stretch', 0.01, 'bend', 0.1, 'potential', @LLog, 'Number_of_intervals', 5); left is original map and then each next (left to right and top to down) map have one more ribbon left and right_
 
 <img width=1000 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/fig11.png"/>
 
-Figure 11. Extension of OneDMap for EM(map, data, 'stretch', 0.01, 'bend', 0.1, 'potential', @LLog, 'Number_of_intervals', 5); left is original map and then each next (left to right and top to down) map have one more ribbon left and right
+_Figure 11. Extension of OneDMap for EM(map, data, 'stretch', 0.01, 'bend', 0.1, 'potential', @LLog, 'Number_of_intervals', 5); left is original map and then each next (left to right and top to down) map have one more ribbon left and right_
 
 As we can see in the original map fraction of points at the border case is considerable but then decrease. Moreover the last extension can be considered as unnecessary.
 
@@ -300,11 +300,11 @@ We train map by Elastic map with following arguments: EM(map, data, 'stretch', 0
 
 <img width=1000 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/fig12.png"/>
 
-Figure 12. Extension of rect2DMap in 3D projection (left), in the internal coordinates with projection onto node (centre) and with projection onto edges (right)
+_Figure 12. Extension of rect2DMap in 3D projection (left), in the internal coordinates with projection onto node (centre) and with projection onto edges (right)_
 
-Fractions of border cases are presented in Table 1.
+Fractions of border cases are presented in table below.
 
-Table 1. Fraction of border cases for example of rect2DMap
+_Table: Fraction of border cases for example of rect2DMap_
 
 | Number of extension | 0 | 1 | 2 | 3 | 4 | 5 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -315,11 +315,11 @@ We train map by Elastic map with following arguments: EM(map, data, 'stretch', 0
 
 <img width=1000 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/fig13.png"/>
 
-Figure 13. Extensions of tri2DMap in 3D projection (left), in the internal coordinates with projection onto node (centre) and with projection onto edges (right)
+_Figure 13. Extensions of tri2DMap in 3D projection (left), in the internal coordinates with projection onto node (centre) and with projection onto edges (right)_
 
-Fractions of border cases are presented in Table 2.
+Fractions of border cases are presented in table below.
 
-Table 2. Fraction of border cases for example of tri2DMap
+_Table: Fraction of border cases for example of tri2DMap_
 
 | Number of extension | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -436,7 +436,7 @@ Let us require to have the same bending energy for maps with different number of
 
 <img height=174 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/fig14.png"/>
 
-Figure 14. Two maps for fragment of circle with two (a and c) and four (b) edges
+_Figure 14. Two maps for fragment of circle with two (a and c) and four (b) edges_
 
 Let us denote the coordinates of three points in the left figure as (-1,0),(0,_h_),(1,0). In this case bending elastic energy is
 
@@ -564,7 +564,7 @@ We use faces presented by map for colouring. For smoothness we split each face (
 
 <img height=80 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/fig15.png"/>
 
-Figure 15. Grid detailing
+_Figure 15. Grid detailing_
 
 ### <a name="L72">Function defined in nodes and in arbitrary points
 In this case we can directly calculate values of function in nodes of new grid. Example of function defined in nodes can be coordinate of original attributes. Example of function defined in arbitrary point can be Fisher’s discriminant value or logistic regression value.
@@ -581,7 +581,7 @@ One of the properties of high dimension is almost Gaussian form of any distribut
 <img height=340 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/fig16.png"/>
 <img height=350 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/flatDensity.png"/>
 
-Figure 16. Density map colouring for density estimated in space (left) and in projection (right)
+_Figure 16. Density map colouring for density estimated in space (left) and in projection (right)_
 
 There are many types of kernel functions for such usage [[9](#R9)]. For map colouring we decided to use Gaussian kernel in form
 
@@ -604,19 +604,19 @@ Data set contains two arcs with shift 4 in z direction. The top arc contains 100
 <img height=300 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/fig171.png"/>
 <img height=300 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/fig172.png"/>
 
-Figure 17. Original and EM(map, data, 'stretch', 0.01, 'bend', 0.1 );
+_Figure 17. Original and EM(map, data, 'stretch', 0.01, 'bend', 0.1 );_
 
 <img height=300 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/fig181.png"/>
 <img height=300 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/fig182.png"/>
 
-Figure 18. EM(map, data, 'stretch', 0.01, 'bend', 0.1, 'potential', @L2, 'Number_of_intervals', 2); left
-EM(map, data, 'stretch', 0.01, 'bend', 0.1, 'potential', @L1, 'Number_of_intervals', 5); right
+_Figure 18. EM(map, data, 'stretch', 0.01, 'bend', 0.1, 'potential', @L2, 'Number_of_intervals', 2); left
+EM(map, data, 'stretch', 0.01, 'bend', 0.1, 'potential', @L1, 'Number_of_intervals', 5); right_
 
 <img height=300 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/fig191.png"/>
 <img height=300 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/fig192.png"/>
 
-Figure 19. EM(map, data, 'stretch', 0.01, 'bend', 0.1, 'potential', @LLog, 'Number_of_intervals', 5); left<br>
-EM(map, data, 'stretch', 0.01, 'bend', 0.1, 'potential', @L2, 'Number_of_intervals', 2, 'intshrinkage', 0.7); right
+_Figure 19. EM(map, data, 'stretch', 0.01, 'bend', 0.1, 'potential', @LLog, 'Number_of_intervals', 5); left<br>
+EM(map, data, 'stretch', 0.01, 'bend', 0.1, 'potential', @L2, 'Number_of_intervals', 2, 'intshrinkage', 0.7); right_
 
 We can see that LLog or L1 norm have approximately the same robustness property as L2 with trimming.
 
@@ -626,19 +626,19 @@ Data set contains two arcs with shift 5 in x direction. The shifted arc contains
 <img height=300 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/fig201.png"/>
 <img height=300 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/fig202.png"/>
 
-Figure 20. Original and EM(map, data, 'stretch', 0.01, 'bend', 0.1 );
+_Figure 20. Original and EM(map, data, 'stretch', 0.01, 'bend', 0.1 );_
 
 <img height=300 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/fig211.png"/>
 <img height=300 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/fig212.png"/>
 
-Figure 21. EM(map, data, 'stretch', 0.01, 'bend', 0.1, 'potential', @L2, 'Number_of_intervals', 2); left<br>
-EM(map, data, 'stretch', 0.01, 'bend', 0.1, 'potential', @L1, 'Number_of_intervals', 5); right
+_Figure 21. EM(map, data, 'stretch', 0.01, 'bend', 0.1, 'potential', @L2, 'Number_of_intervals', 2); left<br>
+EM(map, data, 'stretch', 0.01, 'bend', 0.1, 'potential', @L1, 'Number_of_intervals', 5); right_
 
 <img height=300 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/fig221.png"/>
 <img height=300 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/fig222.png"/>
 
-Figure 22. EM(map, data, 'stretch', 0.01, 'bend', 0.1, 'potential', @LLog, 'Number_of_intervals', 5); left<br>
-EM(map, data, 'stretch', 0.01, 'bend', 0.1, 'potential', @L2, 'Number_of_intervals', 2, 'intshrinkage', 0.5);
+_Figure 22. EM(map, data, 'stretch', 0.01, 'bend', 0.1, 'potential', @LLog, 'Number_of_intervals', 5); left<br>
+EM(map, data, 'stretch', 0.01, 'bend', 0.1, 'potential', @L2, 'Number_of_intervals', 2, 'intshrinkage', 0.5);_
 
 We can see that LLog or L1 norm have approximately the same robustness property as L2 with trimming. We can also estimate uniformity of nodes loading.
 
@@ -650,31 +650,31 @@ We can see that LLog or L1 norm have approximately the same robustness property 
 
 <img height=300 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/fig235.png"/>
 
-Figure 23. Left to right< top – down:<br>
+_Figure 23. Left to right< top – down:<br>
 EM(map, data, 'stretch', 0.01, 'bend', 0.1 );<br>
 EM(map, data, 'stretch', 0.01, 'bend', 0.1, 'potential', @L2, 'Number_of_intervals', 2);<br>
 EM(map, data, 'stretch', 0.01, 'bend', 0.1, 'potential', @L1, 'Number_of_intervals', 5);<br>
 EM(map, data, 'stretch', 0.01, 'bend', 0.1, 'potential', @LLog, 'Number_of_intervals', 5);<br>
-EM(map, data, 'stretch', 0.01, 'bend', 0.1, 'potential', @L2, 'Number_of_intervals', 2, 'intshrinkage', 0.5);
+EM(map, data, 'stretch', 0.01, 'bend', 0.1, 'potential', @L2, 'Number_of_intervals', 2, 'intshrinkage', 0.5);_
 
 We can see that all _L<sub>2</sub>_ based graphs have approximately uniform distribution of number of points per node (approximately the same size of all nodes). _L<sub>1</sub>_ and _L<sub>log</sub>_ based maps are considerably less uniform. This effect can be compensated by decreasing of stretch modulo (see Figure 24).
 
 <a name="fig24"><img height=300 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/fig241.png"/>
 <img height=300 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/fig242.png"/>
 
-Figure 24. EM(map, data, 'stretch', 0.01, 'bend', 0.1, 'potential', @L1, 'Number_of_intervals', 5); left<br>
-EM(map, data, 'stretch', 0.001, 'bend', 0.1, 'potential', @L1, 'Number_of_intervals', 5); right
+_Figure 24. EM(map, data, 'stretch', 0.01, 'bend', 0.1, 'potential', @L1, 'Number_of_intervals', 5); left<br>
+EM(map, data, 'stretch', 0.001, 'bend', 0.1, 'potential', @L1, 'Number_of_intervals', 5); right_
 
 <a name="fig25"><img height=300 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/fig25.png"/>
 
-Figure 25. EM(map, data, 'stretch', 0.001, 'bend', 0.1, 'potential', @L1, 'Number_of_intervals', 5);
+_Figure 25. EM(map, data, 'stretch', 0.001, 'bend', 0.1, 'potential', @L1, 'Number_of_intervals', 5);_
 
 ### <a name="L83">Fragment of sphere
 
 <img height=300 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/fig261.png"/>
 <img height=300 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/fig262.png"/>
 
-Figure 26. Original and EM(map, data, 'stretch', 0.001, 'bend', 0.01);
+_Figure 26. Original and EM(map, data, 'stretch', 0.001, 'bend', 0.01);_
 
 ### <a name="L84">Two fragments of sphere
 Data set contains two fragments of sphere with shift 5 in z direction. The shifted sphere contains 100 points (green) and the bottom fragment of sphere contains 400 points.
@@ -682,19 +682,19 @@ Data set contains two fragments of sphere with shift 5 in z direction. The shift
 <img height=300 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/fig271.png"/>
 <img height=300 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/fig272.png"/>
 
-Figure 27. original and EM(map, data, 'stretch', 0.01, 'bend', 0.1);
+_Figure 27. original and EM(map, data, 'stretch', 0.01, 'bend', 0.1);_
 
 <img height=300 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/fig281.png"/>
 <img height=300 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/fig282.png"/>
 
-Figure 28. EM(map, data, 'stretch', 0.01, 'bend', 0.1, 'potential', @L2, 'Number_of_intervals', 2); left<br>
-EM(map, data, 'stretch', 0.001, 'bend', 0.1, 'potential', @L1, 'Number_of_intervals', 5); right
+_Figure 28. EM(map, data, 'stretch', 0.01, 'bend', 0.1, 'potential', @L2, 'Number_of_intervals', 2); left<br>
+EM(map, data, 'stretch', 0.001, 'bend', 0.1, 'potential', @L1, 'Number_of_intervals', 5); right_
 
 <img height=300 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/fig291.png"/>
 <img height=300 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/fig292.png"/>
 
-Figure 29. EM(map, data, 'stretch', 0.0001, 'bend', 0.1, 'potential', @LLog, 'Number_of_intervals', 5);left<br>
-EM(map, data, 'stretch', 0.01, 'bend', 0.1, 'potential', @L2, 'Number_of_intervals', 2, 'intshrinkage', 0.5);
+_Figure 29. EM(map, data, 'stretch', 0.0001, 'bend', 0.1, 'potential', @LLog, 'Number_of_intervals', 5);left<br>
+EM(map, data, 'stretch', 0.01, 'bend', 0.1, 'potential', @L2, 'Number_of_intervals', 2, 'intshrinkage', 0.5);_
 
 We can see that for this data robustness of _L<sub>1</sub>_ and _L<sub>log</sub>_ based maps are considerably worse. Moreover to avoid of almost collapse of maps we decrease stretch modulo 10 times for _L<sub>1</sub>_ based map and 100 times for _L<sub>log</sub>_ based map. Both _L<sub>1</sub>_ and _L<sub>log</sub>_ based maps are far from desirable shape. This mean that for such data the _L<sub>2</sub>_ based map with trimming is preferable.
 
@@ -737,11 +737,11 @@ where data is matrix of data points. Figure of map in the internal coordinates i
 
 <img height=100 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/fig30.png"/>
 
-Figure 30. Example of the one dimensional map with four nodes: nodes’ numbers are located above the node, edges’ numbers (blue) are located below edge, ribs are depicted by red lines and its numbers (green) are located below rib.
+_Figure 30. Example of the one dimensional map with four nodes: nodes’ numbers are located above the node, edges’ numbers (blue) are located below edge, ribs are depicted by red lines and its numbers (green) are located below rib._
 
 Internal coordinates of nodes are presented in table below
 
-Table: Internal coordinates of oneMap
+_Table: Internal coordinates of oneMap_
 
 | Node number | 1 | 2 | 3 | 4 |
 | --- | --- | --- | --- | --- |
@@ -749,7 +749,7 @@ Table: Internal coordinates of oneMap
 
 List of edges and list of ribs are presented in tables below:
 
-Table: List of edges of oneMap
+_Table: List of edges of oneMap_
 
 | Edge # | Node 1 | Node 2 |
 | --- | --- | --- |
@@ -757,7 +757,7 @@ Table: List of edges of oneMap
 | 2 | 2 | 3 |
 | 3 | 3 | 4 |
 
-Table: List of ribs of oneMap
+_Table: List of ribs of oneMap_
 
 | Rib # | Node 1 | Node 2 | Node 3 |
 | --- | --- | --- | --- |
@@ -787,18 +787,18 @@ where data is matrix of data points. Figure of map in the internal coordinates i
 
 <img height=200 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/fig31.png"/>
 
-Figure 31. Example of the rectangular 2D map: nodes’ numbers are located left above the nodes; edges’ numbers (blue) are located below horizontal edge and at right side of vertical edges.
+_Figure 31. Example of the rectangular 2D map: nodes’ numbers are located left above the nodes; edges’ numbers (blue) are located below horizontal edge and at right side of vertical edges._
 
 Internal coordinates of nodes and lists of edges, ribs and faces are presented in tables below.
 
-Table: Internal coordinates of rectMap
+_Table: Internal coordinates of rectMap_
 
 | Node number | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | X coordinate | 1 | 1 | 1 | 1 | 2 | 2 | 2 | 2 | 3 | 3 | 3 | 3 | 4 | 4 | 4 | 4 |
 | Y coordinate | 1 | 2 | 3 | 4 | 1 | 2 | 3 | 4 | 1 | 2 | 3 | 4 | 1 | 2 | 3 | 4 |
 
-Table: List of edges of rectMap
+_Table: List of edges of rectMap_
 
 | Edge # | Node 1 | Node 2 |  | Edge # | Node 1 | Node 2 |  | Edge # | Node 1 | Node 2 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -811,7 +811,7 @@ Table: List of edges of rectMap
 | 7 | 9 | 10 |  | 15 | 3 | 7 |  | 23 | 11 | 15 |
 | 8 | 10 | 11 |  | 16 | 4 | 8 |  | 24 | 12 | 16 |
 
-Table: List of ribs of rectMap
+_Table: List of ribs of rectMap_
 
 | Rib # | Node 1 | Node 2 | Node 3 |  | Rib # | Node 1 | Node 2 | Node 3 |  | Rib # | Node 1 | Node 2 | Node 3 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |--- | --- | --- |
@@ -822,7 +822,7 @@ Table: List of ribs of rectMap
 | 5 | 9 | 10 | 11 |  | 11 | 3 | 7 | 11 |  | 16 | 8 | 12 | 16 |
 | 6 | 10 | 11 | 12 |  |  |  |  |  |  |  |  |  |  |
 
-Table: List of faces of rectMap
+_Table: List of faces of rectMap_
 
 | Rib # | Node 1 | Node 2 | Node 3 |  | Rib # | Node 1 | Node 2 | Node 3 |  | Rib # | Node 1 | Node 2 | Node 3 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |--- | --- | --- |
@@ -858,17 +858,17 @@ where data is matrix of data points. Figure of map in the internal coordinates i
 
 <img height=200 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/fig32.png"/>
 
-Figure 32. Example of the triangular 2D map: nodes’ numbers are located above the nodes; edges’ numbers (blue) are located near edges and faces’ numbers (green) are located in the centres of triangles.
+_Figure 32. Example of the triangular 2D map: nodes’ numbers are located above the nodes; edges’ numbers (blue) are located near edges and faces’ numbers (green) are located in the centres of triangles._
 
 
-Table: Internal coordinates of triMap
+_Table: Internal coordinates of triMap_
 
 | Node number | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | X coordinate | 1.00 | 2.00 | 3.00 | 4.00 | 1.50 | 2.50 | 3.50 | 1.00 | 2.00 | 3.00 | 4.00 | 1.50 | 2.50 | 3.50 |
 | Y coordinate | 0.00 | 0.00 | 0.00 | 0.00 | 0.87 | 0.87 | 0.87 | 1.73 | 1.73 | 1.73 | 1.73 | 2.60 | 2.60 | 2.60 |
 
-Table: List of edges of triMap
+_Table: List of edges of triMap_
 
 | Edge # | Node 1 | Node 2 |  | Edge # | Node 1 | Node 2 |  | Edge # | Node 1 | Node 2 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -883,7 +883,7 @@ Table: List of edges of triMap
 | 9 | 12 | 13 |  | 19 | 7 | 11 |  | 28 | 7 | 10 |
 | 10 | 13 | 14 |  |  |  |  |  |  |  |  |
 
-Table: List of ribs of triMap
+_Table: List of ribs of triMap_
 
 | Rib # | Node 1 | Node 2 | Node 3 |  | Rib # | Node 1 | Node 2 | Node 3 |  | Rib # | Node 1 | Node 2 | Node 3 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |--- | --- | --- |
@@ -894,7 +894,7 @@ Table: List of ribs of triMap
 | 5 | 5 | 6 | 7 |  | 11 | 6 | 10 | 14 |  | 16 | 7 | 10 | 13 |
 | 6 | 12 | 13 | 14 |  |  |  |  |  |  |  |  |  |  |
 
-Table: List of faces of triMap
+_Table: List of faces of triMap_
 
 | Rib # | Node 1 | Node 2 | Node 3 |  | Rib # | Node 1 | Node 2 | Node 3 |  | Rib # | Node 1 | Node 2 | Node 3 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |--- | --- | --- |
@@ -930,11 +930,3 @@ Matrices B and C for EM (25) are presented below
 [DOI: 10.1002/pst.486](https://doi.org/10.1002/pst.486)
 
 1. <a name="R9">Kernel (statistics) https://en.wikipedia.org/wiki/Kernel_(statistics)
-
-1. <a name="R10">
-
-1. <a name="R11">
-
-1. <a name="R12">
-
-1. <a name="R13">
