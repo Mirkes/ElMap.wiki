@@ -24,15 +24,15 @@ Table: Times for separate operations (DR means dimensionality reduction)
 | Internal projection to faces map 1 | 5.417223 |  | 0.972030 | 8.689707 |
 | Internal projection to faces map 2 | 4.937798 |  | 0.848013 | 7.742770 |
 
-<img height=330 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/brc011.png"/>
-<img height=330 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/brc012.png"/>
+<img height=300 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/brc011.png"/>
+<img height=300 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/brc012.png"/>
 
 _Figure 1. Data points in the space of the first two PCs (left) and first three PCs (right)_
 
 For comparison of ElMap and VidaExpert two maps are presented in Figure 2. We can see that map of ElMap is harder and smoother. To obtain the same map as in ViDaExpert we select another modulos. We use continuation of fitting. We can see that the most similar map is the right map in Figure 4. Our fitted map is called map1.
 
-<img height=400 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/brc021.png"/>
-<img height=400 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/brc022.png"/>
+<img height=250 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/brc021.png"/>
+<img height=250 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/brc022.png"/>
 
 _Figure 2. Comparison of ElMap ('stretch', 0.01, 'bend', 0.1) (left) and ViDaExpert maps (right)_
 
