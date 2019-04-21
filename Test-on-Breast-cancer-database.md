@@ -31,49 +31,49 @@ _Figure 1. Data points in the space of the first two PCs (left) and first three 
 
 For comparison of ElMap and VidaExpert two maps are presented in Figure 2. We can see that map of ElMap is harder and smoother. To obtain the same map as in ViDaExpert we select another modulos. We use continuation of fitting. We can see that the most similar map is the right map in Figure 4. Our fitted map is called map1.
 
-<img height=250 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/brc021.png"/>
-<img height=250 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/brc022.png"/>
+<img height=300 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/brc021.png"/>
+<img height=300 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/brc022.png"/>
 
 _Figure 2. Comparison of ElMap ('stretch', 0.01, 'bend', 0.1) (left) and ViDaExpert maps (right)_
 
-<img height=400 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/brc031.png"/>
-<img height=400 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/brc032.png"/>
+<img height=300 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/brc031.png"/>
+<img height=300 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/brc032.png"/>
 
 _Figure 3. Continuation of fitting ('stretch', 0, 'bend', 0.1); (left) and ('stretch', 0, 'bend', 0.01) (right)_
 
-<img height=400 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/brc041.png"/>
-<img height=400 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/brc042.png"/>
+<img height=300 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/brc041.png"/>
+<img height=300 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/brc042.png"/>
 
 _Figure 4. Continuation of fitting ('stretch', 0, 'bend', 0.2); (left) and ('stretch', 0, 'bend', 0.5) (right)_
 
 The next experiment is attempt to form map by other trajectory: originally we use stronger parameters and then will soften it. Results are presented in Figure 5. This map is called map 2.
 
-<img height=400 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/brc051.png"/>
-<img height=400 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/brc052.png"/><br>
-<img height=400 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/brc053.png"/>
-<img height=400 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/brc054.png"/>
+<img height=300 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/brc051.png"/>
+<img height=300 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/brc052.png"/><br>
+<img height=300 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/brc053.png"/>
+<img height=300 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/brc054.png"/>
 
 _Figure 5. Fitting of ElMap without restart for 'stretch', 0.01, 'bend', 1; 'stretch', 0, 'bend', 1; 'stretch', 0, 'bend', 0.5; 'stretch', 0, 'bend', 0.1_
 
 ## Internal coordinates images
 Projections of points into nodes are presented in Figure 6.
 
-<img height=400 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/brc061.png"/>
-<img height=400 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/brc062.png"/>
-<img height=400 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/brc063.png"/>
-<img height=400 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/brc064.png"/>
-<img height=400 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/brc065.png"/>
-<img height=400 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/brc066.png"/>
+<img height=300 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/brc061.png"/>
+<img height=300 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/brc062.png"/>
+<img height=300 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/brc063.png"/>
+<img height=300 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/brc064.png"/>
+<img height=300 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/brc065.png"/>
+<img height=300 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/brc066.png"/>
 
 _Figure 6. Nodes proportional to number of projected points: map1 is left and map2 is right_
 
-<img height=400 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/brc071.png"/>
+<img height=300 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/brc071.png"/>
 <img height=400 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/brc072.png"/>
 
 _Figure 7. Projection to edges: map1 is left and map2 is right_
   
-<img height=400 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/brc081.png"/>
-<img height=400 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/brc082.png"/>
+<img height=300 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/brc081.png"/>
+<img height=300 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/brc082.png"/>
 
 _Figure 8. Projection to faces: map1 is left and map2 is right_
 
@@ -83,21 +83,21 @@ Results of test are exactly the same as for direct test exclude time spent which
 ## Transposed test
 Figures of transposed test (Each gene is object and sample of patients is set of attributes. Spent time is presented in ‘Transposed’ column of the table above.
  
-<img height=400 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/brc09.png"/>
+<img height=300 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/brc09.png"/>
 
 _Figure 9. 3D image of genes distribution_
   
-<img height=400 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/brc101.png"/>
-<img height=400 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/brc102.png"/>
+<img height=300 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/brc101.png"/>
+<img height=300 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/brc102.png"/>
 
 _Figure 10. Nodes proportional to number of projected points: map1 is left and map2 is right_
   
-<img height=400 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/brc111.png"/>
-<img height=400 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/brc112.png"/>
+<img height=300 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/brc111.png"/>
+<img height=300 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/brc112.png"/>
 
 _Figure 11. Projection to edges: map1 is left and map2 is right_
   
-<img height=400 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/brc121.png"/>
-<img height=400 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/brc122.png"/>
+<img height=300 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/brc121.png"/>
+<img height=300 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/brc122.png"/>
 
 _Figure 12. Projection to faces: map1 is left and map2 is right_
