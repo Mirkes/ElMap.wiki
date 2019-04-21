@@ -24,8 +24,8 @@ Table: Times for separate operations (DR means dimensionality reduction)
 | Internal projection to faces map 1 | 5.417223 |  | 0.972030 | 8.689707 |
 | Internal projection to faces map 2 | 4.937798 |  | 0.848013 | 7.742770 |
 
-<img height=350 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/brc011.png"/>
-<img height=350 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/brc012.png"/>
+<img height=330 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/brc011.png"/>
+<img height=330 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/brc012.png"/>
 
 _Figure 1. Data points in the space of the first two PCs (left) and first three PCs (right)_
 
