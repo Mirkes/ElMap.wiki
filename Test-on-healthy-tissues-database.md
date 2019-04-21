@@ -28,3 +28,44 @@ Table: Class definition
 | THYROID | 18 | <img src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/ico17.png"/> | |  |  |  |
 | TONSIL | 19 | <img src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/ico18.png"/>  |  |  |  |
 | UTERUS | 20 | <img src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/ico19.png"/> |  |  |  |
+
+## Feature/record removing
+Unfortunately database contains missing values. To resolve this problem we decide to use procedure of record/features removing with following algorithm:
+1. For each record calculate fraction of missed values.
+
+1. For each attribute calculate fraction of missed values.
+
+1. Select record with maximal fraction of missed values r.
+
+1. Select feature with maximal fraction of missed values f.
+
+1. If we have only one feature with missed values then remove this feature. Stop.
+
+1. If we have only one record with missed values then remove this record. Stop.
+
+1. If f>r then remove feature.
+
+1. If r>f then remove record.
+
+At the beginning we have missed values in all records and in 10,1090 features among 10,387. There is record with 33.3% of missed values and attribute with 24.5% of missed values.
+
+After de-gapping (usage of degup function from the [Data imputation repository](https://github.com/Mirkes/DataImputation)) database we have 66 instances and 1,570 attributes. These means that proposed algorithm is not very appropriate for data cleaning because we lost too many data.
+
+Classes for ‘cleaned’ database are presented in table below.
+
+Table: Class definition for degapped database
+
+| Tissue | Number | Icon |  | Tissue | Tissue | Number | Icon |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| ADRENAL | 9 | <img src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/ico10.png"/> | | BLADDER |  | 1 | <img src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/ico20.png"/> |
+| BRAIN | 2 | <img src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/ico1.png"/> | | BOWEL | MUSCLE | 1 |  |
+| ESOPHAGUS | 4 | <img src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/ico7.png"/> | | BREAST | PARATHYROID  | 1 |  |
+| FALLOPIAN | 7 | <img src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/ico11.png"/> | | CERVIX | SPLEEN | 1 |   |
+| LUNG  | 5 | <img src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/ico5.png"/> | | COLON | STOCMACH | 1 |   |
+| PROSTATE | 6 | <img src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/ico6.png"/> | | DIAPHRAGM | TESTES | 1 |   |
+| SALIVARY | 3 | <img src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/ico2.png"/> | | HEART | THYMUS | 1 |  |
+| THYROID | 8 | <img src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/ico9.png"/> | | KIDNEY | TONSIL | 1 |   |
+| | | | | LIVER | UTERINE | 1 |   |
+| | | | | LYMPHNODE | UTERUS | 1 |   |
+
+
