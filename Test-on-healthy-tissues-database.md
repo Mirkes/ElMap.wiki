@@ -68,4 +68,35 @@ Table: Class definition for degapped database
 | | | | | LIVER | UTERINE | 1 |   |
 | | | | | LYMPHNODE | UTERUS | 1 |   |
 
+a
+<img height=100 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/ht0111.png"/>
+<img height=100 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/ht0112.png"/>
+<img height=100 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/ht0113.png"/>
+<img height=100 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/ht0114.png"/>
+<br>b
+<img height=100 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/ht0121.png"/>
+<img height=100 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/ht0122.png"/>
+<img height=100 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/ht0123.png"/>
+<img height=100 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/ht0124.png"/>
+<br>c
+<img src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/ht0131.png"/>
+<img src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/ht0132.png"/>
+<img src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/ht0133.png"/>
+<img src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/ht0134.png"/>
+<br>d
+<img src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/ht0141.png"/>
+<img src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/ht0142.png"/>
+<img src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/ht0143.png"/>
+<img src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/ht0144.png"/>
+<br>e
+<img src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/ht0151.png"/>
+<img src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/ht0152.png"/>
+<img src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/ht0153.png"/>
+<img src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/ht0154.png"/>
+<br>f
+<img src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/ht0161.png"/>
+<img src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/ht0162.png"/>
+<img src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/ht0163.png"/>
+<img src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/ht0164.png"/>
 
+Figure 1. Fitting of ElMap without restart for (top down) with (left to right) 3D image, projection onto nodes, onto edges and onto faces; a – without training; b – 'stretch', 0.01, 'bend', 0.1; c – 'stretch', 0, 'bend', 0.1; d – 'stretch', 0, 'bend', 0.01; e – 'stretch', 0, 'bend', 0.2; f – 'stretch', 0, 'bend', 0.5
