@@ -69,15 +69,15 @@ Table: Class definition for degapped database
 | | | | | LYMPHNODE | UTERUS | 1 |   |
 
 a
-<img height=100 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/ht0111.png"/>
-<img height=100 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/ht0112.png"/>
-<img height=100 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/ht0113.png"/>
-<img height=100 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/ht0114.png"/>
+<img height=125 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/ht0111.png"/>
+<img height=125 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/ht0112.png"/>
+<img height=125 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/ht0113.png"/>
+<img height=125 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/ht0114.png"/>
 <br>b
-<img height=100 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/ht0121.png"/>
-<img height=100 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/ht0122.png"/>
-<img height=100 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/ht0123.png"/>
-<img height=100 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/ht0124.png"/>
+<img height=120 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/ht0121.png"/>
+<img height=120 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/ht0122.png"/>
+<img height=120 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/ht0123.png"/>
+<img height=120 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/ht0124.png"/>
 <br>c
 <img src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/ht0131.png"/>
 <img src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/ht0132.png"/>
