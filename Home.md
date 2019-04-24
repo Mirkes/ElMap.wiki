@@ -16,8 +16,10 @@ This document shows several examples of Elastic Maps colouring. Word vwrsion of 
 There are several files with elastic map demo. All these files are located in the “tests” folder of repository.
 This document contains several examples of Elastic maps usage.
 
-## Maps with small number of colours
-You can find code in the file [InternalMapColouring7Test.m](https://github.com/Mirkes/ElMap/blob/master/tests/InternalMapColouring7Test.m) in tests folder. Text of example is presented below as fragments with corresponding maps.
+## Map creation and 3D visualisation
+You can find code in the file [ExternalMapColouringTest.m](https://github.com/Mirkes/ElMap/blob/master/tests/ExternalMapColouringTest.m) in tests folder.
+
+The first fragment is common  for three map colouring tests. This fragment simple creats and fits map.
 
 Creation map for demo.
 ```matlab
@@ -42,6 +44,7 @@ EM(map, d1n, 'stretch', 0, 'bend', 0.1);
 ```
 
 The first map simply presents distribution of data points in the space of the first three principal components. It is not necessary to train map for this. Formed figure ca be rotated by standard Matlab tool (see, for example the right figure below).
+
 Two pairs provide possibility to colour points of different classes by different colours:
 Pair `'classes', col` defines classes of points;
 Pair `'markColour', colours` defines colours to use. User also can select different shapes for markers by `'markShape'` and size of marker for different classes by `'markSize'`.
@@ -55,7 +58,47 @@ saveFigures('figures/Distribution.png');
 <img height=250 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/Distribution.png"/>
 <img height=250 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/Distribution2.png"/>
 
-Now we will draw density map. Two function calls to do this are presented below. The first call draw flat map (left figure below) and the second draw 3D density (right figure below). These calls remove drawing of map nodes by `'nodeMarker', 'none'`, specified thin lines to draw map by `'lineWidth', 0.5`, specified classes and colours to depict classes by `'classes', col, 'markColour', colours`. Both these commands request drawing of density `'coloring', 'density'` and usage of reduced colour map wit 7 colours `'ColorMap', parula(7)`.
+The next fragment visualises 3D maps with reduced (left) and non reduced (right) color map
+
+```matlab
+% Draw the density by density function
+drawMap(map, d1n, 'projType', 2, 'nodeMarker', 'none', 'lineWidth', 0.5,...
+            'classes', col, 'markColour', colours, ...
+            'coloring', 'density', 'ColorMap', parula(7));
+saveFigures('figures/flatDensity3D.png');
+drawMap(map, d1n, 'projType', 2, 'nodeMarker', 'none', 'lineWidth', 0.5,...
+            'classes', col, 'markColour', colours, ...
+            'coloring', 'density', 'ColorMap', parula);
+saveFigures('figures/flatDensity3DC.png');
+```
+
+These two calles used following optional arguments
+
+- `'coloring', 'density'` means colouring map according with data density
+
+- `'projType', 2` means projection of data points onto nearest face. It is necessary to calculate density of points projections.
+
+- `'nodeMarker', 'none'` means absebce of map nodes.
+
+- `'lineWidth', 0.5` means drawing of thin map edges.
+
+- `'classes', col` defines belonging of data points to classes.
+
+- `'markColour', colours` defines colours to depict points of each class.
+
+- `'ColorMap', parula` means usage of color map parula.
+
+- `'ColorMap', parula(7)` means usage of color map parula with 7 colours only.
+
+As a result we have following map visualisations:
+
+<img height=250 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/flatDensity3D.png"/>
+<img height=250 src="https://github.com/Mirkes/ElMap/blob/master/wikiFigures/flatDensity3DC.png"/>
+
+## Maps with small number of colours
+You can find code in the file [InternalMapColouring7Test.m](https://github.com/Mirkes/ElMap/blob/master/tests/InternalMapColouring7Test.m) in tests folder. Text of example is presented below as fragments with corresponding maps.
+
+Let us draw density map. Two function calls to do this are presented below. The first call draw flat map (left figure below) and the second draw 3D density (right figure below). These calls remove drawing of map nodes by `'nodeMarker', 'none'`, specified thin lines to draw map by `'lineWidth', 0.5`, specified classes and colours to depict classes by `'classes', col, 'markColour', colours`. Both these commands request drawing of density `'coloring', 'density'` and usage of reduced colour map wit 7 colours `'ColorMap', parula(7)`.
 The difference is defined by `'flatColoring', true` in the first call to draw flat map (left figure below) and with `'flatColoring', false` in the  second call to draw 3D map (right figure below).
 
 ```matlab
