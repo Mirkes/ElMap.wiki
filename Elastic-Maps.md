@@ -124,6 +124,8 @@ Following methods is provided by the **MapGeometry** class:
 **preprocessData** performs data preprocessing if **preprocessDataInit** method created nonempty preprocessing. 
 getDisp is method to access disp field of map.
 
+**deprocessData** performs operation inverse with respect to **preprocessData**.
+
 **associate** is method to find nearest node for each data point. This method returns the number of nearest node and squared distance to it.
 
 **borderCases** is method to calculate fraction of data points which are projected into border nodes (see “Map extrapolation”).
