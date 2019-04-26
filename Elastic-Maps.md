@@ -89,9 +89,9 @@ Each map must be descendant of MapGeometry class and must include following prop
 
 **Preproc** is true if data were preprocessed.
 
-**Means** can be empty if **preproc** is false and contains mean of data otherwise.
+**Means** contains mean of data otherwise.
 
-**PCs** can be empty if **preproc** is false and contains set of PCs otherwise.
+**PCs** contains set of PCs otherwise. Number of PCs can be specified in the call of **Init** method.
 
 Each map must provide following methods.
 
